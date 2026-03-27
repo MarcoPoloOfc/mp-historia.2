@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>História de Roma — Guia de Prova + Para Crianças</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Cormorant+SC:wght@300;400;500;600;700&family=Uncial+Antiqua&family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet">
+<style>
+/* ═══ VARIABLES ═══ */
+:root {
+  --bg:#080604;--bg2:#0f0c08;--bg3:#181209;--bg4:#201a0e;
+  --gold:#c9a035;--gold-l:#e8c96a;--gold-d:#7a5e1a;
+  --gold-glow:rgba(201,160,53,0.18);
+  --red:#8b1a1a;--red-l:#c0392b;
+  --cream:#f0e2c4;--cream-d:#a89070;
+  --text:#ccc0a0;--div:rgba(201,160,53,0.18);--trap-bg:#100404;
+  --k-bg:#fff9f0;--k-bg2:#fff3e0;--k-bg3:#ffecc7;--k-bg4:#ffe4b5;
+  --k-blue:#4a9eff;--k-blue-d:#1a6fd4;
+  --k-red:#ff5c5c;--k-red-d:#cc2200;
+  --k-green:#34c47c;--k-yellow:#ffd43b;--k-yellow-d:#e6a800;
+  --k-purple:#9b59b6;--k-orange:#ff8c42;
+  --k-text:#3a2c1e;--k-text2:#6b5040;
+}
+/* ═══ LIGHT MODE OVERRIDE ═══ */
+body.light-mode #panel-adult{background:#f5f0e8 !important;}
+body.light-mode #panel-adult::before{background:radial-gradient(ellipse 80% 50% at 20% 20%,rgba(180,130,30,0.07),transparent 60%),radial-gradient(ellipse 60% 40% at 80% 80%,rgba(120,40,40,0.05),transparent 60%) !important;}
+body.light-mode nav{background:rgba(240,235,220,0.97) !important;border-bottom-color:rgba(150,110,30,0.25) !important;}
+body.light-mode .nav-link{color:#7a5e1a !important;}
+body.light-mode .nav-link:hover,body.light-mode .nav-link.active{color:#4a3500 !important;background:rgba(180,130,20,0.12) !important;border-color:rgba(180,130,20,0.3) !important;}
+body.light-mode .wrap *{--bg:#f5f0e8;--bg2:#ede5d4;--bg3:#e3d8c2;--bg4:#d8cab0;--text:#3a2c18;--cream:#2a1e0a;--cream-d:#5a4020;--div:rgba(150,110,30,0.22);--trap-bg:#fff0f0;}
+body.light-mode .hero-ornament{color:#b09030 !important;opacity:0.3 !important;}
+body.light-mode .hero h1{color:#6b4800 !important;text-shadow:0 0 60px rgba(180,120,0,0.2) !important;}
+body.light-mode .hero-eyebrow,body.light-mode .hero-scroll{color:#9a7020 !important;}
+body.light-mode .hero-sub{color:#5a4020 !important;}
+body.light-mode .hero-meta{border-color:rgba(150,110,30,0.3) !important;}
+body.light-mode .hero-meta span{border-color:rgba(150,110,30,0.3) !important;color:#7a5e1a !important;}
+body.light-mode .section-num{color:#b09030 !important;}
+body.light-mode .section-title{color:#2a1e0a !important;}
+body.light-mode .section-title em{color:#5a4020 !important;}
+body.light-mode .section-label{color:#9a7020 !important;}
+body.light-mode .root-card{background:linear-gradient(135deg,rgba(180,140,30,0.1),rgba(180,140,30,0.04)) !important;border-color:rgba(150,110,30,0.4) !important;}
+body.light-mode .topic{background:#ede5d4 !important;border-color:rgba(150,110,30,0.2) !important;}
+body.light-mode .topic-title{color:#8b6010 !important;}
+body.light-mode .topic-body p,.light-mode .root-body p{color:#3a2c18 !important;}
+body.light-mode .mnote{border-left-color:rgba(150,110,30,0.3) !important;}
+body.light-mode .mnote p{color:#5a4020 !important;}
+body.light-mode .mnote-label{color:#9a7020 !important;}
+body.light-mode .trap{background:#fff5f5 !important;}
+body.light-mode .trap p{color:#7a2020 !important;}
+body.light-mode .trap strong{color:#5a1010 !important;}
+body.light-mode .hl{background:rgba(180,140,30,0.08) !important;color:#4a3010 !important;}
+body.light-mode .col-card{background:#e3d8c2 !important;border-color:rgba(150,110,30,0.2) !important;}
+body.light-mode .col-title{color:#9a7020 !important;}
+body.light-mode .col-card p{color:#3a2c18 !important;}
+body.light-mode .chain-trigger{background:#e3d8c2 !important;border-color:rgba(150,110,30,0.25) !important;color:#8b6010 !important;}
+body.light-mode .chain-trigger:hover{background:#d8cab0 !important;}
+body.light-mode .chain-text{color:#3a2c18 !important;}
+body.light-mode .concept-card{background:#ede5d4 !important;border-color:rgba(150,110,30,0.2) !important;}
+body.light-mode .concept-val{color:#5a4020 !important;}
+body.light-mode .mapa-title{color:#2a1e0a !important;}
+body.light-mode .mapa-sub{color:#5a4020 !important;}
+body.light-mode .orn span{color:#9a7020 !important;}
+body.light-mode .sim-title{color:#2a1e0a !important;}
+body.light-mode .sim-desc,.light-mode .sim-eyebrow{color:#5a4020 !important;}
+body.light-mode .source-box{background:#ede5d4 !important;}
+body.light-mode .source-body p{color:#3a2c18 !important;}
+body.light-mode .sim-q{background:#ede5d4 !important;}
+body.light-mode .sim-q-text p{color:#2a1e0a !important;}
+body.light-mode .answer-p{color:#3a2c18 !important;}
+body.light-mode .answer-tip{background:rgba(180,140,30,0.08) !important;color:#4a3010 !important;}
+
+/* ═══ DARK MODE TOGGLE BUTTON ═══ */
+#mode-toggle{
+  position:fixed;
+  bottom:28px;right:28px;
+  width:50px;height:50px;
+  border-radius:50%;
+  border:1.5px solid var(--div);
+  background:rgba(15,12,8,0.92);
+  backdrop-filter:blur(10px);
+  cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;
+  z-index:500;
+  box-shadow:0 4px 24px rgba(0,0,0,0.5),0 0 0 1px rgba(201,160,53,0.1);
+  transition:all 0.3s;
+}
+#mode-toggle:hover{
+  transform:scale(1.1);
+  box-shadow:0 6px 30px rgba(0,0,0,0.6),0 0 20px rgba(201,160,53,0.15);
+}
+body.light-mode #mode-toggle{
+  background:rgba(240,230,200,0.95);
+  border-color:rgba(150,110,30,0.3);
+  box-shadow:0 4px 20px rgba(0,0,0,0.15);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+
+/* ═══ TAB SWITCHER ═══ */
+.tab-switcher{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;height:52px;box-shadow:0 2px 20px rgba(0,0,0,0.5);}
+.tab-btn{flex:1;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;transition:all 0.3s;}
+.tab-btn.adult{background:rgba(8,6,4,0.97);color:var(--gold-d);font-family:'Cormorant SC',serif;font-size:12px;letter-spacing:3px;border-right:1px solid var(--div);}
+.tab-btn.adult.active{color:var(--gold-l);background:rgba(12,9,3,1);}
+.tab-btn.kids{background:#fffbf0;color:#b07030;font-family:'Fredoka One',sans-serif;font-size:17px;}
+.tab-btn.kids.active{background:#fff8e5;color:#d06000;}
+.panel{display:none;}
+.panel.active{display:block;}
+
+/* ═══════════════════════════════════
+   ADULT PANEL
+═══════════════════════════════════ */
+#panel-adult{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;line-height:1.8;min-height:100vh;}
+#panel-adult::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse 80% 50% at 20% 20%,rgba(201,160,53,0.04),transparent 60%),radial-gradient(ellipse 60% 40% at 80% 80%,rgba(139,26,26,0.06),transparent 60%);pointer-events:none;z-index:0;}
+#progress{position:fixed;top:52px;left:0;height:2px;width:0%;background:linear-gradient(90deg,var(--red),var(--gold));z-index:999;transition:width .1s linear;}
+nav{position:fixed;top:52px;left:0;right:0;background:rgba(8,6,4,0.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--div);z-index:100;padding:10px 40px;display:flex;justify-content:center;}
+.nav-links{display:flex;gap:2px;}
+.nav-link{font-family:'Cormorant SC',serif;font-size:11px;letter-spacing:3px;color:var(--cream-d);text-decoration:none;padding:6px 18px;border:1px solid transparent;border-radius:1px;transition:all .25s;cursor:pointer;}
+.nav-link:hover,.nav-link.active{color:var(--gold-l);border-color:var(--div);background:var(--gold-glow);}
+.wrap{max-width:960px;margin:0 auto;padding:0 36px 120px;position:relative;z-index:1;}
+
+/* Hero */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:150px 0 80px;position:relative;}
+.hero-ornament{font-family:'Uncial Antiqua',serif;font-size:80px;color:var(--gold-d);opacity:.4;margin-bottom:24px;animation:float 6s ease-in-out infinite;}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero-eyebrow{font-family:'Cormorant SC',serif;font-size:11px;letter-spacing:6px;color:var(--gold-d);margin-bottom:20px;animation:fadeUp 1s ease both;}
+.hero h1{font-family:'Cormorant SC',serif;font-size:clamp(40px,8vw,80px);font-weight:700;color:var(--gold-l);line-height:1.1;letter-spacing:2px;text-shadow:0 0 80px rgba(201,160,53,.35);animation:fadeUp 1s ease .15s both;margin-bottom:8px;}
+.hero h1 span{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.45em;font-weight:300;letter-spacing:8px;color:var(--cream-d);margin-top:8px;}
+.hero-sub{font-style:italic;color:var(--cream-d);font-size:19px;animation:fadeUp 1s ease .3s both;margin:20px 0;}
+.hero-meta{display:flex;font-family:'Cormorant SC',serif;font-size:11px;letter-spacing:3px;color:var(--gold-d);animation:fadeUp 1s ease .45s both;border:1px solid var(--div);border-radius:2px;overflow:hidden;margin-top:8px;}
+.hero-meta span{padding:10px 24px;border-right:1px solid var(--div);}
+.hero-meta span:last-child{border-right:none;}
+.hero-scroll{position:absolute;bottom:40px;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:'Cormorant SC',serif;font-size:10px;letter-spacing:4px;color:var(--gold-d);}
+.hero-scroll::after{content:'';width:1px;height:40px;background:linear-gradient(to bottom,var(--gold-d),transparent);animation:scrollPulse 2s ease-in-out infinite;}
+@keyframes scrollPulse{0%,100%{opacity:.4;transform:scaleY(1)}50%{opacity:1;transform:scaleY(1.2)}}
+
+/* Sections */
+.section{padding:80px 0 20px;}
+.section-header{display:grid;grid-template-columns:auto 1fr;margin-bottom:50px;border-bottom:1px solid var(--div);padding-bottom:28px;align-items:end;}
+.section-num{font-family:'Uncial Antiqua',serif;font-size:90px;color:var(--gold);opacity:.12;line-height:.8;margin-right:24px;padding-bottom:4px;user-select:none;}
+.section-label{font-family:'Cormorant SC',serif;font-size:10px;letter-spacing:5px;color:var(--gold-d);margin-bottom:6px;}
+.section-title{font-family:'Cormorant SC',serif;font-size:clamp(20px,3.5vw,30px);font-weight:600;color:var(--cream);line-height:1.25;}
+.section-title em{display:block;font-family:'Cormorant Garamond',serif;font-weight:300;font-style:italic;font-size:.65em;color:var(--cream-d);margin-top:4px;letter-spacing:1px;}
+
+/* Root card */
+.root-card{background:linear-gradient(135deg,rgba(201,160,53,.07),rgba(201,160,53,.02));border:1px solid rgba(201,160,53,.3);border-top:3px solid var(--gold);border-radius:2px;padding:28px 32px;margin-bottom:24px;position:relative;overflow:hidden;}
+.root-card::before{content:'';position:absolute;top:0;right:0;width:120px;height:120px;background:radial-gradient(circle,rgba(201,160,53,.08),transparent 70%);pointer-events:none;}
+
+/* ═══ TOPIC WITH MARGIN NOTE ═══ */
+.topic{background:var(--bg2);border:1px solid var(--div);border-left:3px solid var(--gold-d);border-radius:2px;padding:28px 30px 24px;margin-bottom:18px;transition:border-left-color .3s,box-shadow .3s;}
+.topic:hover{border-left-color:var(--gold);box-shadow:inset 0 0 40px rgba(201,160,53,.04),-2px 0 20px rgba(201,160,53,.06);}
+.topic-title{font-family:'Cormorant SC',serif;font-size:13.5px;font-weight:600;color:var(--gold);letter-spacing:2px;margin-bottom:14px;display:flex;align-items:center;gap:10px;}
+.topic-title .num{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border:1px solid var(--gold-d);border-radius:50%;font-size:10px;color:var(--gold-d);font-family:'Cormorant SC',serif;flex-shrink:0;}
+
+/* Grid layout: content + margin note */
+.topic-grid{display:grid;grid-template-columns:1fr 190px;gap:24px;align-items:start;}
+.root-grid{display:grid;grid-template-columns:1fr 190px;gap:24px;align-items:start;}
+.topic-body p,.root-body p{margin-bottom:10px;color:var(--text);}
+.topic-body p:last-child,.root-body p:last-child{margin-bottom:0;}
+.topic-body ul{padding-left:22px;margin:8px 0 10px;}
+.topic-body ul li{margin-bottom:5px;}
+.topic-body ul li::marker{color:var(--gold-d);}
+
+/* Margin note */
+.mnote{border-left:1px solid rgba(201,160,53,.3);padding:4px 0 4px 16px;position:sticky;top:120px;}
+.mnote-label{font-family:'Cormorant SC',serif;font-size:9px;letter-spacing:3px;color:var(--gold-d);margin-bottom:8px;display:flex;align-items:center;gap:6px;}
+.mnote-label::before{content:'';width:16px;height:1px;background:var(--gold-d);}
+.mnote p{font-size:13px;color:var(--cream-d);font-style:italic;line-height:1.65;}
+.mnote strong{color:var(--gold-d);font-weight:500;font-style:normal;}
+
+strong{color:var(--cream);font-weight:500;}
+em{color:var(--gold-d);font-style:italic;}
+
+/* Trap */
+.trap{background:var(--trap-bg);border:1px solid rgba(139,26,26,.4);border-left:4px solid var(--red-l);border-radius:2px;padding:20px 24px;margin:18px 0 0;position:relative;overflow:hidden;}
+.trap::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at top left,rgba(139,26,26,.08),transparent 60%);pointer-events:none;}
+.trap-label{font-family:'Cormorant SC',serif;font-size:10px;letter-spacing:4px;color:var(--red-l);margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.trap p{color:#c4a0a0;font-size:17px;position:relative;}
+.trap strong{color:#e0c0b8;}
+
+/* Highlight */
+.hl{border-left:2px solid var(--gold);padding:14px 20px;margin:14px 0;background:rgba(201,160,53,.05);font-style:italic;color:var(--cream-d);font-size:17px;}
+
+/* Cols */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0;}
+.col-card{background:var(--bg3);border:1px solid var(--div);border-radius:2px;padding:16px 18px;}
+.col-title{font-family:'Cormorant SC',serif;font-size:10px;letter-spacing:3px;color:var(--gold-d);margin-bottom:8px;}
+.col-card p{font-size:15.5px;line-height:1.65;}
+
+/* Ornament */
+.orn{text-align:center;margin:60px 0;position:relative;}
+.orn::before,.orn::after{content:'';position:absolute;top:50%;width:35%;height:1px;background:linear-gradient(to var(--dir,right),var(--div),transparent);}
+.orn::before{left:0;--dir:right;}
+.orn::after{right:0;--dir:left;}
+.orn span{font-family:'Uncial Antiqua',serif;font-size:22px;color:var(--gold-d);opacity:.5;padding:0 16px;}
+
+/* Mind map section */
+#mapa{padding:80px 0 40px;}
+.mapa-title{font-family:'Cormorant SC',serif;font-size:clamp(20px,3.5vw,28px);font-weight:600;color:var(--cream);text-align:center;margin-bottom:8px;}
+.mapa-sub{text-align:center;font-style:italic;color:var(--cream-d);font-size:16px;margin-bottom:50px;}
+
+/* Accordion */
+.chain-section{margin-bottom:10px;}
+.chain-trigger{width:100%;background:var(--bg3);border:1px solid var(--div);border-left:3px solid var(--gold-d);padding:16px 20px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-family:'Cormorant SC',serif;font-size:13px;letter-spacing:2px;color:var(--gold);text-align:left;transition:all .25s;border-radius:2px;}
+.chain-trigger:hover{background:var(--bg4);border-left-color:var(--gold);}
+.chain-trigger.open{border-left-color:var(--gold-l);background:linear-gradient(90deg,rgba(201,160,53,.07),transparent);}
+.chain-trigger .icon{transition:transform .3s;color:var(--gold-d);font-size:18px;flex-shrink:0;}
+.chain-trigger.open .icon{transform:rotate(90deg);}
+.chain-body{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.4,0,.2,1);}
+.chain-body.open{max-height:700px;}
+.chain-steps{padding:6px 0 6px 20px;border-left:1px dashed var(--div);margin:8px 0 8px 12px;}
+.chain-step{display:flex;align-items:flex-start;gap:14px;padding:10px 0;border-bottom:1px solid rgba(201,160,53,.07);}
+.chain-step:last-child{border-bottom:none;}
+.chain-arrow{color:var(--gold-d);font-size:18px;flex-shrink:0;padding-top:2px;}
+.chain-text{font-size:16px;line-height:1.6;}
+.chain-text strong{color:var(--cream);}
+.chain-text em{color:var(--gold-d);font-style:italic;}
+
+/* Concept grid */
+.concept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:40px;}
+.concept-card{background:var(--bg2);border:1px solid var(--div);border-radius:2px;padding:18px 16px;text-align:center;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;}
+.concept-card:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,0,0,.5),0 0 20px rgba(201,160,53,.06);}
+.concept-card::before{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold-d),transparent);}
+.concept-icon{font-size:26px;margin-bottom:8px;}
+.concept-label{font-family:'Cormorant SC',serif;font-size:10px;letter-spacing:3px;color:var(--gold-d);margin-bottom:6px;}
+.concept-val{font-size:14.5px;line-height:1.5;color:var(--cream-d);}
+
+/* ═══ ADULT SIMULADO ═══ */
+#simulado-adult{padding:80px 0 40px;}
+.sim-header{text-align:center;margin-bottom:48px;}
+.sim-eyebrow{font-family:'Cormorant SC',serif;font-size:10px;letter-spacing:6px;color:var(--gold-d);margin-bottom:12px;}
+.sim-title{font-family:'Cormorant SC',serif;font-size:clamp(22px,4vw,36px);font-weight:700;color:var(--cream);margin-bottom:12px;}
+.sim-desc{font-style:italic;color:var(--cream-d);font-size:16px;}
+.sim-warn{display:inline-block;border:1px solid rgba(139,26,26,.5);background:var(--trap-bg);color:#c4a0a0;font-family:'Cormorant SC',serif;font-size:10px;letter-spacing:3px;padding:8px 20px;border-radius:1px;margin-top:14px;}
+
+/* Sources */
+.sources-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:40px;}
+.source-box{background:var(--bg2);border:1px solid rgba(201,160,53,.35);border-radius:2px;overflow:hidden;}
+.source-header{background:linear-gradient(90deg,rgba(201,160,53,.12),transparent);padding:14px 20px;border-bottom:1px solid var(--div);display:flex;align-items:center;gap:12px;}
+.source-badge{font-family:'Cormorant SC',serif;font-size:9px;letter-spacing:3px;background:var(--gold-d);color:var(--bg);padding:3px 10px;}
+.source-meta{font-family:'Cormorant SC',serif;font-size:11px;letter-spacing:2px;color:var(--gold-d);}
+.source-body{padding:20px;}
+.source-body p{font-size:16px;line-height:1.75;color:var(--cream-d);}
+.source-body .source-cite{font-family:'Cormorant SC',serif;font-size:10px;letter-spacing:2px;color:var(--gold-d);margin-top:12px;border-top:1px solid var(--div);padding-top:10px;}
+.source-img-placeholder{background:var(--bg3);border:1px dashed rgba(201,160,53,.25);margin-bottom:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:180px;border-radius:1px;}
+.source-img-placeholder .statue-icon{font-size:64px;opacity:.6;}
+.source-img-placeholder p{font-family:'Cormorant SC',serif;font-size:10px;letter-spacing:3px;color:var(--gold-d);}
+.source-body .desc{font-size:14px;font-style:italic;color:var(--cream-d);line-height:1.7;}
+.source-analysis{background:rgba(201,160,53,.04);border-top:1px solid var(--div);padding:12px 20px;}
+.source-analysis p{font-size:13px;color:var(--gold-d);font-family:'Cormorant SC',serif;letter-spacing:1px;}
+
+/* Questions */
+.sim-questions{margin-top:8px;}
+.sim-q{background:var(--bg2);border:1px solid var(--div);border-radius:2px;margin-bottom:12px;overflow:hidden;}
+.sim-q-trigger{width:100%;background:transparent;border:none;cursor:pointer;padding:22px 26px;display:flex;align-items:flex-start;gap:18px;text-align:left;transition:background .25s;}
+.sim-q-trigger:hover{background:rgba(201,160,53,.03);}
+.sim-q-trigger.open{background:linear-gradient(90deg,rgba(201,160,53,.06),transparent);border-bottom:1px solid var(--div);}
+.sim-q-num{font-family:'Uncial Antiqua',serif;font-size:32px;color:var(--gold-d);opacity:.6;line-height:1;flex-shrink:0;padding-top:2px;}
+.sim-q-text{flex:1;}
+.sim-q-label{font-family:'Cormorant SC',serif;font-size:9px;letter-spacing:3px;color:var(--gold-d);margin-bottom:6px;}
+.sim-q-text p{font-size:17px;color:var(--cream);line-height:1.6;}
+.sim-q-icon{color:var(--gold-d);font-size:16px;flex-shrink:0;padding-top:6px;transition:transform .3s;}
+.sim-q-trigger.open .sim-q-icon{transform:rotate(90deg);}
+.sim-q-body{max-height:0;overflow:hidden;transition:max-height .6s cubic-bezier(.4,0,.2,1);}
+.sim-q-body.open{max-height:1200px;}
+.sim-q-answer{padding:24px 26px 24px 78px;}
+.answer-label{font-family:'Cormorant SC',serif;font-size:9px;letter-spacing:4px;color:var(--gold);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+.answer-label::after{content:'';flex:1;height:1px;background:var(--div);}
+.answer-p{font-size:16px;line-height:1.8;color:var(--text);margin-bottom:12px;}
+.answer-p strong{color:var(--cream);}
+.answer-p:last-child{margin-bottom:0;}
+.answer-tip{background:rgba(201,160,53,.06);border-left:2px solid var(--gold);padding:12px 16px;margin-top:16px;font-style:italic;font-size:15px;color:var(--cream-d);}
+.answer-trap{background:var(--trap-bg);border:1px solid rgba(139,26,26,.4);border-left:3px solid var(--red-l);padding:14px 18px;margin-top:14px;font-size:15px;color:#c4a0a0;border-radius:1px;}
+.answer-trap strong{color:#e0c0b8;}
+.sources-ref{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;}
+.src-badge{font-family:'Cormorant SC',serif;font-size:9px;letter-spacing:2px;background:rgba(201,160,53,.12);color:var(--gold-d);border:1px solid var(--div);padding:3px 12px;border-radius:1px;}
+
+/* ═══ REVEAL ═══ */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+/* ═══════════════════════════════════
+   KIDS PANEL
+═══════════════════════════════════ */
+#panel-kids{background:var(--k-bg);font-family:'Nunito',sans-serif;color:var(--k-text);min-height:100vh;padding-top:52px;}
+.kids-wrap{max-width:980px;margin:0 auto;padding:0 24px 120px;}
+
+/* Kids Hero */
+.kids-hero{text-align:center;padding:48px 24px 36px;background:linear-gradient(180deg,#fff8e8,#fff3d0);border-bottom:4px dashed var(--k-yellow);margin-bottom:32px;}
+.kids-hero-emoji{font-size:72px;display:block;margin-bottom:12px;animation:kBounce 2.5s ease-in-out infinite;}
+@keyframes kBounce{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+.kids-hero h1{font-family:'Fredoka One',sans-serif;font-size:clamp(28px,7vw,60px);color:var(--k-blue-d);margin-bottom:10px;}
+.kids-hero h1 span{color:var(--k-orange);}
+.kids-hero-sub{font-size:18px;color:var(--k-text2);font-weight:700;margin-bottom:16px;}
+.kids-badge{display:inline-block;background:var(--k-yellow);color:#7a4000;padding:6px 18px;border-radius:40px;font-family:'Fredoka One',sans-serif;font-size:15px;box-shadow:0 3px 0 var(--k-yellow-d);margin:4px;}
+
+/* Kids nav */
+.kids-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:14px 20px;background:#fff8e8;position:sticky;top:52px;z-index:90;border-bottom:3px solid var(--k-bg3);box-shadow:0 2px 12px rgba(0,0,0,.06);}
+.kids-nav-btn{background:white;border:2.5px solid var(--k-bg4);border-radius:30px;padding:7px 18px;font-family:'Nunito',sans-serif;font-weight:800;font-size:13px;color:var(--k-text2);cursor:pointer;transition:all .2s;white-space:nowrap;}
+.kids-nav-btn:hover,.kids-nav-btn.active{background:var(--k-blue);border-color:var(--k-blue-d);color:white;transform:translateY(-2px);box-shadow:0 4px 0 var(--k-blue-d);}
+
+/* Kids section */
+.k-section{padding:36px 0 8px;}
+.k-section-header{display:flex;align-items:center;gap:14px;margin-bottom:24px;padding-bottom:14px;border-bottom:3px dashed var(--k-bg3);}
+.k-section-emoji{font-size:44px;flex-shrink:0;}
+.k-section-title{font-family:'Fredoka One',sans-serif;font-size:clamp(20px,4vw,32px);color:var(--k-blue-d);line-height:1.2;}
+.k-section-title span{display:block;font-family:'Nunito',sans-serif;font-size:.55em;font-weight:700;color:var(--k-text2);margin-top:4px;}
+
+/* Kids root */
+.k-root{background:linear-gradient(135deg,#fffbe6,#fff3cc);border:3px solid var(--k-yellow);border-radius:18px;padding:22px 26px;margin-bottom:18px;box-shadow:0 5px 0 var(--k-yellow-d);position:relative;}
+.k-root::before{content:'💡';position:absolute;top:-16px;left:22px;font-size:28px;background:white;padding:0 4px;border-radius:50%;}
+
+/* ═══ Kids topic with margin note ═══ */
+.k-topic{background:white;border:3px solid var(--k-bg4);border-radius:16px;padding:22px 24px;margin-bottom:18px;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 0 var(--k-bg3);}
+.k-topic:hover{transform:translateY(-3px);box-shadow:0 7px 0 var(--k-bg3);}
+.k-topic-title{font-family:'Fredoka One',sans-serif;font-size:20px;display:flex;align-items:center;gap:10px;margin-bottom:14px;}
+.k-topic-num{background:var(--k-blue);color:white;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;box-shadow:0 3px 0 var(--k-blue-d);}
+.k-topic-grid{display:grid;grid-template-columns:1fr 160px;gap:16px;align-items:start;}
+.k-root-grid{display:grid;grid-template-columns:1fr 160px;gap:16px;align-items:start;}
+.k-topic-body p,.k-root-body p{font-size:16px;line-height:1.7;color:var(--k-text);margin-bottom:10px;font-weight:600;}
+.k-topic-body p:last-child{margin-bottom:0;}
+
+/* Kids margin note (post-it) */
+.k-mnote{background:linear-gradient(145deg,#fff9d0,#fff0a0);border:2px dashed var(--k-yellow-d);border-radius:10px;padding:12px 10px;transform:rotate(1deg);box-shadow:2px 3px 10px rgba(0,0,0,.1);position:sticky;top:120px;}
+.k-mnote-label{font-family:'Fredoka One',sans-serif;font-size:12px;color:var(--k-yellow-d);margin-bottom:6px;}
+.k-mnote p{font-size:12.5px;color:#7a4800;font-weight:700;line-height:1.5;}
+
+/* Kids misc */
+.k-story{background:linear-gradient(135deg,#e8f4ff,#d4eaff);border-left:5px solid var(--k-blue);border-radius:0 12px 12px 0;padding:14px 18px;margin:12px 0;font-size:16px;line-height:1.7;color:#1a4a7a;font-weight:600;}
+.k-story::before{content:'📖 ';}
+.k-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0;}
+.k-col{background:var(--k-bg2);border:2px solid var(--k-bg4);border-radius:12px;padding:14px 16px;}
+.k-col-title{font-family:'Fredoka One',sans-serif;font-size:14px;color:var(--k-blue-d);margin-bottom:6px;}
+.k-col p{font-size:14px;line-height:1.6;color:var(--k-text);}
+.k-trap{background:linear-gradient(135deg,#fff0f0,#ffe4e4);border:3px solid var(--k-red);border-radius:16px;padding:18px 20px;margin:16px 0 0;}
+.k-trap-label{font-family:'Fredoka One',sans-serif;font-size:17px;color:var(--k-red-d);margin-bottom:8px;display:flex;align-items:center;gap:8px;}
+.k-trap p{font-size:15px;line-height:1.7;color:#6b2020;font-weight:600;}
+.k-trap strong{color:var(--k-red-d);}
+.k-fact{background:linear-gradient(135deg,#f0fff4,#d4f5e0);border:2.5px solid var(--k-green);border-radius:12px;padding:13px 16px;margin:12px 0;font-size:15px;line-height:1.7;color:#1a5c3a;font-weight:700;display:flex;gap:10px;align-items:flex-start;}
+.k-fact-icon{font-size:22px;flex-shrink:0;}
+.k-chain{margin:18px 0;}
+.k-chain-step{display:flex;align-items:flex-start;gap:12px;padding:10px 14px;margin-bottom:5px;background:white;border:2px solid var(--k-bg4);border-radius:12px;transition:transform .15s;}
+.k-chain-step:hover{transform:translateX(5px);}
+.k-chain-arrow{background:var(--k-orange);color:white;font-size:16px;font-weight:800;padding:2px 9px;border-radius:7px;flex-shrink:0;box-shadow:0 2px 0 #c05000;}
+.k-chain-text{font-size:15px;line-height:1.6;color:var(--k-text);font-weight:600;}
+.k-chain-text strong{color:var(--k-blue-d);}
+.k-div{text-align:center;margin:32px 0;font-size:32px;animation:kSpin 10s linear infinite;}
+@keyframes kSpin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+.k-concept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px;}
+.k-concept-card{background:white;border:3px solid var(--k-bg4);border-radius:14px;padding:18px 12px;text-align:center;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 0 var(--k-bg3);}
+.k-concept-card:hover{transform:translateY(-4px);box-shadow:0 8px 0 var(--k-bg3);}
+.k-concept-card:nth-child(1){border-color:#4a9eff;}
+.k-concept-card:nth-child(2){border-color:#ffd43b;}
+.k-concept-card:nth-child(3){border-color:#34c47c;}
+.k-concept-card:nth-child(4){border-color:#ff5c5c;}
+.k-concept-card:nth-child(5){border-color:#9b59b6;}
+.k-concept-card:nth-child(6){border-color:#ff8c42;}
+.k-concept-icon{font-size:32px;margin-bottom:8px;}
+.k-concept-title{font-family:'Fredoka One',sans-serif;font-size:15px;color:var(--k-text);margin-bottom:5px;}
+.k-concept-desc{font-size:13px;color:var(--k-text2);line-height:1.5;font-weight:600;}
+.k-recap{background:linear-gradient(135deg,#f4e8ff,#ead4ff);border:3px solid var(--k-purple);border-radius:18px;padding:22px 26px;margin-top:28px;}
+.k-recap-title{font-family:'Fredoka One',sans-serif;font-size:22px;color:var(--k-purple);margin-bottom:14px;display:flex;align-items:center;gap:10px;}
+.k-recap ul{list-style:none;padding:0;}
+.k-recap ul li{padding:9px 0;border-bottom:2px dashed rgba(155,89,182,.2);font-size:16px;color:#5a2280;font-weight:700;display:flex;gap:10px;align-items:flex-start;}
+.k-recap ul li:last-child{border-bottom:none;}
+.k-recap ul li::before{content:'⭐';flex-shrink:0;}
+
+/* ═══ KIDS SIMULADO ═══ */
+#simulado-kids{padding:40px 0 20px;}
+.k-sim-header{text-align:center;padding:28px;background:linear-gradient(135deg,#e8f4ff,#d4eaff);border-radius:20px;margin-bottom:28px;border:3px solid var(--k-blue);}
+.k-sim-header h2{font-family:'Fredoka One',sans-serif;font-size:clamp(24px,5vw,40px);color:var(--k-blue-d);margin-bottom:8px;}
+.k-sim-header p{font-size:16px;color:#1a4a7a;font-weight:700;}
+.k-sources-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px;}
+.k-source-box{background:white;border:3px solid var(--k-bg4);border-radius:16px;overflow:hidden;box-shadow:0 4px 0 var(--k-bg3);}
+.k-source-hdr{padding:12px 18px;display:flex;align-items:center;gap:10px;border-bottom:2px solid var(--k-bg4);}
+.k-source-hdr.s1{background:linear-gradient(90deg,#e8f4ff,#f0f9ff);}
+.k-source-hdr.s2{background:linear-gradient(90deg,#fff0e8,#fff8f0);}
+.k-source-num{font-family:'Fredoka One',sans-serif;font-size:14px;background:var(--k-blue);color:white;padding:3px 12px;border-radius:20px;}
+.k-source-num.s2{background:var(--k-orange);}
+.k-source-type{font-family:'Fredoka One',sans-serif;font-size:14px;color:var(--k-text2);}
+.k-source-content{padding:16px 18px;}
+.k-source-content p{font-size:15px;line-height:1.7;color:var(--k-text);font-weight:600;}
+.k-source-content .k-cite{font-size:13px;color:var(--k-text2);margin-top:10px;border-top:2px dashed var(--k-bg4);padding-top:8px;}
+.k-statue-placeholder{background:var(--k-bg2);border:2px dashed var(--k-bg4);border-radius:10px;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin-bottom:12px;}
+.k-statue-placeholder .big-emoji{font-size:56px;}
+.k-statue-placeholder p{font-family:'Fredoka One',sans-serif;font-size:13px;color:var(--k-text2);}
+.k-q-block{background:white;border:3px solid var(--k-bg4);border-radius:16px;margin-bottom:12px;overflow:hidden;box-shadow:0 4px 0 var(--k-bg3);}
+.k-q-trigger{width:100%;background:transparent;border:none;cursor:pointer;padding:18px 20px;display:flex;align-items:flex-start;gap:14px;text-align:left;transition:background .25s;}
+.k-q-trigger:hover{background:var(--k-bg2);}
+.k-q-trigger.open{background:linear-gradient(90deg,#e8f4ff,#f8fcff);border-bottom:2px solid var(--k-bg4);}
+.k-q-num{background:var(--k-blue);color:white;font-family:'Fredoka One',sans-serif;font-size:20px;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 3px 0 var(--k-blue-d);}
+.k-q-content{flex:1;}
+.k-q-tag{font-family:'Fredoka One',sans-serif;font-size:12px;color:var(--k-text2);margin-bottom:4px;}
+.k-q-content p{font-size:16px;color:var(--k-text);font-weight:700;line-height:1.5;}
+.k-q-icon{font-size:20px;flex-shrink:0;padding-top:4px;transition:transform .3s;}
+.k-q-trigger.open .k-q-icon{transform:rotate(90deg);}
+.k-q-body{max-height:0;overflow:hidden;transition:max-height .6s ease;}
+.k-q-body.open{max-height:1200px;}
+.k-answer{padding:20px 20px 20px 74px;}
+.k-answer-title{font-family:'Fredoka One',sans-serif;font-size:16px;color:var(--k-green);margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.k-answer p{font-size:15px;line-height:1.7;color:var(--k-text);font-weight:600;margin-bottom:10px;}
+.k-answer p:last-child{margin-bottom:0;}
+.k-answer-hl{background:linear-gradient(135deg,#e8f4ff,#d4eaff);border-left:4px solid var(--k-blue);border-radius:0 10px 10px 0;padding:12px 16px;margin:12px 0;font-size:15px;color:#1a4a7a;font-weight:700;}
+.k-answer-warn{background:linear-gradient(135deg,#fff0f0,#ffe4e4);border:2px solid var(--k-red);border-radius:10px;padding:12px 16px;margin-top:10px;font-size:14px;color:#6b2020;font-weight:700;}
+.k-srcs{display:flex;gap:6px;margin-bottom:10px;}
+.k-src-tag{background:var(--k-bg3);border-radius:20px;padding:3px 12px;font-family:'Fredoka One',sans-serif;font-size:12px;color:var(--k-text2);}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:768px){
+  .topic-grid,.root-grid{grid-template-columns:1fr;}
+  .mnote{border-left:none;border-top:1px solid var(--div);padding:12px 0 0;margin-top:10px;position:static;}
+  .k-topic-grid,.k-root-grid{grid-template-columns:1fr;}
+  .k-mnote{transform:none;margin-top:10px;position:static;}
+  .sources-grid,.k-sources-grid{grid-template-columns:1fr;}
+  .k-cols,.cols{grid-template-columns:1fr;}
+  .concept-grid,.k-concept-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:480px){
+  .wrap{padding:0 16px 100px;}
+  .kids-wrap{padding:0 14px 100px;}
+  .sim-q-answer{padding:20px 18px;}
+  .k-answer{padding:18px;}
+  .hero h1{font-size:36px;}
+  nav{padding:8px 10px;}
+  .nav-link{font-size:9px;letter-spacing:1px;padding:5px 6px;}
+  .section-num{font-size:60px;margin-right:14px;}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ TAB SWITCHER ═══ -->
+<div class="tab-switcher">
+  <button class="tab-btn adult active" onclick="switchTab('adult',this)">
+    🏛 &nbsp;Guia de Prova
+  </button>
+  <button class="tab-btn kids" onclick="switchTab('kids',this)">
+    🌟 Para Crianças 🌟
+  </button>
+</div>
+<!-- credit chip -->
+<div style="position:fixed;top:52px;right:0;z-index:150;background:rgba(8,6,4,0.88);border-left:1px solid rgba(201,160,53,0.15);border-bottom:1px solid rgba(201,160,53,0.15);padding:3px 14px;display:flex;align-items:center;gap:7px;">
+  <span style="font-family:'Cormorant SC',serif;font-size:9px;letter-spacing:2px;color:rgba(201,160,53,0.45);">BY</span>
+  <a href="https://instagram.com/marco_polo_ofc" target="_blank" style="font-family:'Cormorant SC',serif;font-size:9px;letter-spacing:2px;color:rgba(201,160,53,0.65);text-decoration:none;">@marco_polo_ofc</a>
+</div>
+
+<!-- ══════════════════════════════════════════════
+   ADULT PANEL
+══════════════════════════════════════════════ -->
+<div id="panel-adult" class="panel active">
+<div id="progress"></div>
+
+<nav>
+  <div class="nav-links">
+    <a class="nav-link active" href="#inicio">Início</a>
+    <a class="nav-link" href="#parte1">República</a>
+    <a class="nav-link" href="#parte2">Império</a>
+    <a class="nav-link" href="#parte3">Queda</a>
+    <a class="nav-link" href="#mapa">Mapa Mental</a>
+    <a class="nav-link" href="#simulado-adult">Simulado</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-ornament">SPQR</div>
+  <div class="hero-eyebrow">Guia de Prova · História Antiga · Prof. Guido Guimarães Santos</div>
+  <h1>Roma<span>República ao Colapso</span></h1>
+  <p class="hero-sub">Causas estruturais · Análise crítica de fontes · Armadilhas da prova · Simulado dissertativo</p>
+  <div class="hero-meta">
+    <span>Séc. II a.C.</span><span>→ 476 d.C.</span><span>Dissertativa</span><span>2 Fontes</span>
+  </div>
+  <div class="hero-scroll">DESLIZE</div>
+</section>
+
+<!-- PARTE I -->
+<section class="section reveal" id="parte1">
+  <div class="section-header">
+    <div class="section-num">I</div>
+    <div class="section-info">
+      <div class="section-label">Parte Um · Séc. II–I a.C.</div>
+      <div class="section-title">A Crise da República Romana<em>Por que as instituições falharam</em></div>
+    </div>
+  </div>
+
+  <!-- ROOT CARD -->
+  <div class="root-card reveal">
+    <div class="topic-title">🏛 Causa Raiz — O Colapso Estrutural</div>
+    <div class="root-grid">
+      <div class="root-body">
+        <p>A República romana foi <strong>desenhada para uma cidade-estado</strong>, não para administrar um império mediterrâneo. A expansão pós-Guerras Púnicas criou uma contradição fatal: <strong>enriqueceu a elite patrícia</strong> e destruiu os pequenos agricultores — que perdiam suas terras enquanto lutavam nas guerras do Estado.</p>
+        <p>Quando as terras foram absorvidas pelos latifúndios da elite, a base social do exército desapareceu. A política pacífica cedeu lugar à violência como ferramenta normal de poder.</p>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Contradição estrutural: expansão territorial <strong>enriqueceu a elite</strong> e arruinou os agricultores. Instituições republicanas criadas para cidade-estado não suportaram o peso do Império.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 1 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">1</span> Os Irmãos Graco — Tibério e Caio</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <div class="cols">
+          <div class="col-card"><div class="col-title">Proposta</div><p>Reforma agrária para redistribuir terras públicas ocupadas ilegalmente pela elite aos camponeses falidos.</p></div>
+          <div class="col-card"><div class="col-title">Consequência histórica</div><p>Ambos assassinados por senadores. A violência física tornou-se <strong>ferramenta política normalizada</strong> em Roma.</p></div>
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Armadilha · Não eram altruístas</div>
+          <p>Os Graco <strong>não agiram por bondade ou ideal de igualdade social</strong>. O objetivo era puramente pragmático: apenas proprietários de terra podiam servir no exército. Sem camponeses com terra, Roma perderia soldados. A reforma agrária era uma <strong>estratégia militar disfarçada de política social</strong>.</p>
+        </div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Reforma agrária = <strong>estratégia militar</strong>, não altruísmo. Assassinato dos Graco = primeiro uso normalizado da violência na política romana.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 2 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">2</span> A Ditadura de Sula — Optimates vs. Populares</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <p>O conflito cristalizou-se em dois campos: <strong>Optimates</strong> (elite conservadora do Senado) vs. <strong>Populares</strong> (que buscavam apoio nas massas populares).</p>
+        <div class="trap">
+          <div class="trap-label">⚠ Armadilha · O conceito de "ditadura" romana</div>
+          <p>Em Roma, <em>ditador</em> era um <strong>cargo legal e temporário</strong> — máximo 6 meses para emergências. Sula <strong>perverteu completamente</strong> esse instituto: invadiu Roma com exército próprio (soldados leais ao general, não ao Estado) e instalou um governo por força bruta, massacrando inimigos políticos sem qualquer limite temporal.</p>
+        </div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p><strong>Ditadura romana</strong> = cargo legal de 6 meses. Sula <strong>perverteu o conceito</strong>: invadiu Roma com exército pessoal e governou por força, sem limite temporal.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 3 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">3</span> A Revolta de Espártaco</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <div class="trap">
+          <div class="trap-label">⚠ Armadilha · O anacronismo abolicionista</div>
+          <p>Espártaco <strong>não era um herói abolicionista à la século XIX</strong>. A escravidão era uma instituição universalmente aceita como natural na Antiguidade — inclusive pelos escravizados. Ele lutava <strong>exclusivamente pela própria liberdade individual</strong>, sem qualquer projeto de abolição do sistema escravista. Projetar valores modernos sobre figuras antigas é o erro chamado <em>anacronismo</em>.</p>
+        </div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Espártaco lutou pela <strong>liberdade individual</strong>, não pelo fim da escravidão. Projetar abolicionismo moderno no passado = <strong>anacronismo</strong>.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 4 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">4</span> Conspiração de Catilina & o Problema das Fontes</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <p>Catilina, aristocrata endividado, foi acusado pelo cônsul Cícero de planejar o incêndio de Roma e o cancelamento de todas as dívidas.</p>
+        <div class="trap">
+          <div class="trap-label">⚠ Armadilha · A história é escrita pelos vencedores</div>
+          <p>A narrativa que sobreviveu é <strong>exclusivamente a de Cícero</strong> — que usou maestria retórica para exagerar a ameaça e justificar a execução de cidadãos romanos <strong>sem julgamento</strong>. Lição central: <strong>fontes primárias são sempre parciais</strong>. Pergunte sempre: quem escreveu? Com qual interesse? Para qual audiência?</p>
+        </div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Narrativa de Catilina = <strong>versão do vencedor Cícero</strong>. Toda fonte primária tem interesse e parcialidade. Perguntar: <em>quem escreveu? para quê?</em></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 5 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">5</span> O Triunvirato e Júlio César</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <p>Pompeu, Crasso e César formaram um <em>acordo privado e informal</em> — o <strong>"Monstro de Três Cabeças"</strong> — para monopolizar o poder através de subornos, intimidação e distribuição de cargos. As decisões de Estado passaram a ser tomadas à porta fechada.</p>
+        <div class="hl">César tornou-se <strong>ditador perpétuo</strong> — rompendo o único limite constitucional que restava. Seu assassinato (44 a.C.) foi o último esforço de salvar a República. Fracassou completamente.</div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Triunvirato = poder privado disfarçado de público. <strong>Ditador perpétuo</strong> de César violou a última barreira constitucional → assassinato → fim da República.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="orn"><span>❧</span></div>
+
+<!-- PARTE II -->
+<section class="section reveal" id="parte2">
+  <div class="section-header">
+    <div class="section-num">II</div>
+    <div class="section-info">
+      <div class="section-label">Parte Dois · Augusto e Sucessores</div>
+      <div class="section-title">O Império e as Estratégias de Poder<em>Como governar sem parecer tirano</em></div>
+    </div>
+  </div>
+
+  <div class="root-card reveal">
+    <div class="topic-title">👑 O Problema Central de Augusto</div>
+    <div class="root-grid">
+      <div class="root-body">
+        <p>Otávio Augusto precisava consolidar poder absoluto <strong>sem parecer uma ruptura com a República</strong>. A solução: manter os títulos republicanos enquanto acumulava poderes inéditos. Chamou-se de <em>Princeps</em> — "primeiro entre iguais" — nunca de rei ou ditador. Uma propaganda política de altíssima sofisticação.</p>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Augusto = poder absoluto com <strong>aparência republicana</strong>. Título de <em>Princeps</em> ("primeiro entre iguais") ocultava a realidade imperial. Propaganda sofisticada.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 1 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">1</span> Arquitetura como Propaganda de Estado</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <div class="cols">
+          <div class="col-card"><div class="col-title">Ara Pacis — Altar da Paz</div><p>Mensagem: após um século de guerras civis, o imperador trouxe paz. Família imperial unida — garantia visual de sucessão segura.</p></div>
+          <div class="col-card"><div class="col-title">Arcos & Colunas Triunfais</div><p>Coluna de Trajano, Arco de Constantino: lembretes físicos permanentes da força indiscutível do poder imperial em cada cidade.</p></div>
+        </div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p><strong>Monumentos = propaganda em pedra</strong>. Ara Pacis = paz imperial. Arcos e colunas = força permanente. Arte como instrumento de legitimação política.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 2 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">2</span> Numismática e o Culto da Imagem</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <p>Sem televisão ou jornais, o rosto do imperador <strong>circulava em cada moeda</strong> do império — do Reno à Mesopotâmia. Estratégia de <em>onipresença simbólica</em> que garantia reconhecimento mesmo onde nenhum soldado chegava.</p>
+        <p>O <strong>Augusto de Prima Porta</strong>: governante descalço (símbolo de divindade), protegido pelos deuses — unindo poder político e legitimidade religiosa numa única escultura.</p>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Moedas = <strong>onipresença imperial</strong> sem comunicação moderna. Estátua descalça = divindade. <strong>Poder político + religioso</strong> fundidos numa só imagem.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 3 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">3</span> Panem et Circenses — Pão e Circo</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <div class="cols">
+          <div class="col-card"><div class="col-title">Obras Públicas</div><p><strong>Aquedutos</strong> (Água Cláudia) e <strong>Termas</strong> (Caracala): o imperador demonstra concretamente que cuida do bem-estar diário de cada cidadão.</p></div>
+          <div class="col-card"><div class="col-title">O Coliseu</div><p>Gladiadores, combates com animais, naumaquias: entretenimento brutal + distribuição de trigo = plebe distraída, saciada e <strong>incapaz de se organizar</strong>.</p></div>
+        </div>
+        <div class="hl">Juvenal sintetizou: os romanos que outrora decidiam guerras e eleições agora anseiam apenas por <strong>pão e espetáculos</strong>. O controle social pelo consumo não foi inventado na modernidade.</div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Obras públicas + entretenimento = plebe <strong>dependente e distraída</strong>. Controle social pelo consumo e pela satisfação de necessidades básicas. Estratégia de longo prazo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="orn"><span>❧</span></div>
+
+<!-- PARTE III -->
+<section class="section reveal" id="parte3">
+  <div class="section-header">
+    <div class="section-num">III</div>
+    <div class="section-info">
+      <div class="section-label">Parte Três · Séc. III–V d.C.</div>
+      <div class="section-title">A Crise do Séc. III e a Queda<em>Implosão lenta, não invasão súbita</em></div>
+    </div>
+  </div>
+
+  <div class="root-card reveal">
+    <div class="topic-title">📉 Causa Estrutural — O Fim da Expansão</div>
+    <div class="root-grid">
+      <div class="root-body">
+        <p>O modelo econômico imperial dependia de <strong>conquistas contínuas</strong>: guerras traziam escravos, saques e tributos. Quando as fronteiras estabilizaram e o Império parou de crescer, todas as contradições internas vieram à superfície simultaneamente, em cadeia.</p>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Roma dependia de <strong>expansão permanente</strong>. Fronteiras estáveis = fim do combustível econômico. As contradições internas vieram à tona em cascata.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 1 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">1</span> Colapso Econômico e a Crise Escravocrata</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <p>Sem guerras → sem escravos novos → <strong>queda drástica da produção agrícola</strong> → escassez de alimentos → inflação galopante.</p>
+        <div class="trap">
+          <div class="trap-label">⚠ Armadilha · A falsificação da moeda</div>
+          <p>Para pagar os exércitos de fronteira, imperadores <strong>adulteraram a própria moeda</strong>: substituíram ouro por cobre e bronze progressivamente. Resultado: <strong>destruição da confiança no sistema monetário</strong> → mais inflação → mais crise. Um círculo vicioso que acelerou o colapso que tentavam evitar.</p>
+        </div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Cadeia: sem guerras → sem escravos → crise agrícola → inflação. <strong>Moeda adulterada</strong> criou círculo vicioso que <em>acelerou</em> o colapso em vez de freá-lo.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 2 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">2</span> Êxodo Urbano e o Nascimento do Colonato</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <p>Com inflação, insegurança e fome nas cidades, os ricos fugiram para grandes propriedades rurais (<em>villas</em>). Os pobres os seguiram em busca de proteção.</p>
+        <div class="hl"><strong>O Colonato</strong>: trabalhadores entregavam parte da produção ao proprietário em troca de proteção e moradia — a <strong>raiz histórica direta do Feudalismo medieval</strong>, marcando o fim da escravidão urbana clássica.</div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Êxodo para as <em>villas</em> rurais. <strong>Colonato</strong> = trabalho em troca de proteção = protótipo direto do <strong>Feudalismo medieval</strong>.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 3 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">3</span> A Ascensão do Cristianismo</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <div class="trap">
+          <div class="trap-label">⚠ Armadilha · Por que a perseguição? Não era só religião</div>
+          <p>Cristãos eram monoteístas e recusavam cultuar o imperador como deus — o que em Roma equivalia a uma <strong>declaração de traição política ao Estado</strong>. Constantino e Teodósio perceberam que o Cristianismo unificava populações e o oficializaram como tentativa de usar a religião como <em>"cola ideológica"</em> para um império já fragmentado.</p>
+        </div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p>Perseguição = <strong>traição política</strong>, não só intolerância religiosa. Constantino oficializou o Cristianismo como <em>"cola ideológica"</em> para unir um império fragmentado.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC 4 -->
+  <div class="topic reveal">
+    <div class="topic-title"><span class="num">4</span> As Invasões Germânicas — O Colapso Final</div>
+    <div class="topic-grid">
+      <div class="topic-body">
+        <div class="trap">
+          <div class="trap-label">⚠ Armadilha dupla · "Bárbaros" e a narrativa da invasão repentina</div>
+          <p><strong>"Bárbaro"</strong> é um termo greco-romano preconceituoso para quem não falava latim/grego. O Império <strong>não caiu abruptamente</strong>: durante décadas, os romanos comercializavam com os germânicos e os integravam ativamente no próprio exército, concedendo cidadania em troca de serviço militar. O colapso foi uma <strong>implosão interna progressiva</strong> — culminando simbolicamente na deposição do último imperador ocidental em <strong>476 d.C.</strong></p>
+        </div>
+      </div>
+      <div class="mnote">
+        <div class="mnote-label">Síntese</div>
+        <p><strong>"Bárbaro"</strong> = xingamento preconceituoso. Queda = <strong>implosão interna progressiva</strong> de séculos, não invasão repentina. Germânicos já estavam integrados no exército. 476 d.C. = ponto final simbólico.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAPA MENTAL -->
+<section id="mapa" class="reveal">
+  <div class="orn"><span>❧</span></div>
+  <div class="mapa-title">Mapa de Conexões Causais</div>
+  <div class="mapa-sub">Clique em cada cadeia para expandir — foco nas relações que caem em dissertativas</div>
+
+  <div style="margin-bottom:36px;">
+    <svg viewBox="0 0 860 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+      <defs>
+        <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="rglow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,.5 L0,5.5 L6,3z" fill="rgba(201,160,53,.45)"/></marker>
+        <marker id="arr-r" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,.5 L0,5.5 L6,3z" fill="rgba(192,57,43,.6)"/></marker>
+      </defs>
+      <path d="M418 232 Q310 175 210 128" stroke="rgba(201,160,53,.22)" stroke-width="1.4" fill="none" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+      <path d="M430 222 Q430 155 430 78" stroke="rgba(201,160,53,.22)" stroke-width="1.4" fill="none" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+      <path d="M442 232 Q550 175 648 128" stroke="rgba(201,160,53,.22)" stroke-width="1.4" fill="none" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+      <path d="M418 268 Q310 325 210 368" stroke="rgba(192,57,43,.28)" stroke-width="1.4" fill="none" stroke-dasharray="5,4" marker-end="url(#arr-r)"/>
+      <path d="M430 278 Q430 355 430 415" stroke="rgba(201,160,53,.2)" stroke-width="1.4" fill="none" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+      <path d="M442 268 Q550 325 648 368" stroke="rgba(201,160,53,.22)" stroke-width="1.4" fill="none" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+      <circle cx="430" cy="250" r="54" fill="rgba(201,160,53,.07)" stroke="rgba(201,160,53,.45)" stroke-width="1.5" filter="url(#glow)"/>
+      <circle cx="430" cy="250" r="46" fill="rgba(8,6,4,.95)" stroke="rgba(201,160,53,.2)" stroke-width="1"/>
+      <text x="430" y="243" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="16" fill="#e8c96a" font-weight="700" letter-spacing="3">ROMA</text>
+      <text x="430" y="262" text-anchor="middle" font-family="'Cormorant Garamond',serif" font-size="11" fill="rgba(201,160,53,.45)" font-style="italic">causa &amp; efeito</text>
+      <g><rect x="72" y="84" width="176" height="56" rx="2" fill="rgba(15,12,8,.97)" stroke="rgba(201,160,53,.38)" stroke-width="1.2"/><rect x="72" y="84" width="176" height="3" fill="rgba(201,160,53,.5)"/><text x="160" y="102" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="8.5" fill="#c9a035" letter-spacing="2.5">CAUSA INICIAL</text><text x="160" y="119" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="12.5" fill="#e8c96a" font-weight="600">Guerras Púnicas</text><text x="160" y="133" text-anchor="middle" font-family="'Cormorant Garamond',serif" font-size="10" fill="rgba(201,160,53,.5)" font-style="italic">elite ↑ · camponeses ↓</text></g>
+      <g><rect x="338" y="20" width="184" height="56" rx="2" fill="rgba(15,12,8,.97)" stroke="rgba(201,160,53,.38)" stroke-width="1.2"/><rect x="338" y="20" width="184" height="3" fill="rgba(201,160,53,.5)"/><text x="430" y="38" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="8.5" fill="#c9a035" letter-spacing="2.5">CONTROLE</text><text x="430" y="55" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="12.5" fill="#e8c96a" font-weight="600">Propaganda Imperial</text><text x="430" y="69" text-anchor="middle" font-family="'Cormorant Garamond',serif" font-size="10" fill="rgba(201,160,53,.5)" font-style="italic">arte · moeda · circo</text></g>
+      <g><rect x="610" y="84" width="176" height="56" rx="2" fill="rgba(15,12,8,.97)" stroke="rgba(201,160,53,.38)" stroke-width="1.2"/><rect x="610" y="84" width="176" height="3" fill="rgba(201,160,53,.5)"/><text x="698" y="102" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="8.5" fill="#c9a035" letter-spacing="2.5">RUPTURA</text><text x="698" y="119" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="12.5" fill="#e8c96a" font-weight="600">Fim da República</text><text x="698" y="133" text-anchor="middle" font-family="'Cormorant Garamond',serif" font-size="10" fill="rgba(201,160,53,.5)" font-style="italic">César → Augusto</text></g>
+      <g><rect x="60" y="360" width="188" height="56" rx="2" fill="rgba(16,4,4,.97)" stroke="rgba(139,26,26,.5)" stroke-width="1.2" filter="url(#rglow)"/><rect x="60" y="360" width="188" height="3" fill="rgba(192,57,43,.65)"/><text x="154" y="378" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="8.5" fill="#c0392b" letter-spacing="2.5">COLAPSO</text><text x="154" y="395" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="12.5" fill="#e8b0a0" font-weight="600">Crise do Séc. III</text><text x="154" y="409" text-anchor="middle" font-family="'Cormorant Garamond',serif" font-size="10" fill="rgba(192,57,43,.5)" font-style="italic">sem escravos → inflação</text></g>
+      <g><rect x="336" y="418" width="188" height="48" rx="2" fill="rgba(15,12,8,.97)" stroke="rgba(201,160,53,.3)" stroke-width="1.2"/><rect x="336" y="418" width="188" height="3" fill="rgba(201,160,53,.35)"/><text x="430" y="436" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="8.5" fill="#c9a035" letter-spacing="2.5">TRANSIÇÃO</text><text x="430" y="453" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="12" fill="#e8c96a" font-weight="600">Colonato → Feudalismo</text></g>
+      <g><rect x="610" y="360" width="176" height="56" rx="2" fill="rgba(15,12,8,.97)" stroke="rgba(201,160,53,.32)" stroke-width="1.2"/><rect x="610" y="360" width="176" height="3" fill="rgba(201,160,53,.4)"/><text x="698" y="378" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="8.5" fill="#c9a035" letter-spacing="2.5">476 d.C.</text><text x="698" y="395" text-anchor="middle" font-family="'Cormorant SC',serif" font-size="12.5" fill="#e8c96a" font-weight="600">Queda do Ocidente</text><text x="698" y="409" text-anchor="middle" font-family="'Cormorant Garamond',serif" font-size="10" fill="rgba(201,160,53,.5)" font-style="italic">implosão, não invasão</text></g>
+    </svg>
+  </div>
+
+  <div style="margin-bottom:32px;">
+    <div class="chain-section">
+      <button class="chain-trigger" onclick="toggleChain(this)"><span>⚔️&nbsp;&nbsp;Cadeia 1 — Das Guerras Púnicas ao Fim da República</span><span class="icon">›</span></button>
+      <div class="chain-body"><div class="chain-steps">
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Guerras Púnicas</strong> vencem Cartago e expandem o território romano</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Elite enriquece</strong> com saque e escravos; compra terras em massa</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Pequenos agricultores expulsos</strong> de suas terras enquanto servem no exército</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Graco</strong> propõe reforma (objetivo real: manter soldados para o exército)</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Assassinato dos Graco</strong> = violência normalizada como ferramenta política</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Generais com exércitos leais</strong> (Sula, Pompeu, César) tomam o poder diretamente</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>César = ditador perpétuo</strong> → assassinado → Augusto instaura o Império (27 a.C.)</div></div>
+      </div></div>
+    </div>
+    <div class="chain-section">
+      <button class="chain-trigger" onclick="toggleChain(this)"><span>📉&nbsp;&nbsp;Cadeia 2 — Do Fim das Conquistas à Queda do Ocidente</span><span class="icon">›</span></button>
+      <div class="chain-body"><div class="chain-steps">
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Fronteiras estabilizam</strong>: o Império para de se expandir (séc. II d.C.)</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Sem guerras = sem escravos novos</strong>: base da produção agrícola colapsa</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Inflação + escassez</strong> de alimentos nas cidades; crise fiscal do Estado</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Moeda adulterada</strong> (ouro → bronze) para pagar exércitos → mais inflação</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Êxodo urbano</strong>: elite foge para <em>villas</em> rurais; pobres os seguem</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Colonato</strong> substitui escravidão = protótipo do sistema feudal medieval</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Implosão interna</strong> + integração dos germânicos no exército → deposição de Rômulo Augústulo (<em>476 d.C.</em>)</div></div>
+      </div></div>
+    </div>
+    <div class="chain-section">
+      <button class="chain-trigger" onclick="toggleChain(this)"><span>✝️&nbsp;&nbsp;Cadeia 3 — O Papel do Cristianismo</span><span class="icon">›</span></button>
+      <div class="chain-body"><div class="chain-steps">
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text">Cristãos <strong>recusam culto ao imperador</strong> → traição ao Estado → perseguição brutal</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text">Perseguição <strong>não é apenas religiosa</strong>: é questão de lealdade política ao Estado romano</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text">Império fragmentado → Constantino vê no Cristianismo <strong>potencial de unificação ideológica</strong></div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text">Édito de Milão (313 d.C.) → tolerância; Teodósio (380 d.C.) → <strong>religião oficial do Estado</strong></div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text">A Igreja sobrevive ao Império e torna-se a <strong>principal instituição de poder do mundo medieval</strong></div></div>
+      </div></div>
+    </div>
+    <div class="chain-section">
+      <button class="chain-trigger" onclick="toggleChain(this)"><span>📜&nbsp;&nbsp;Cadeia 4 — Análise Crítica de Fontes</span><span class="icon">›</span></button>
+      <div class="chain-body"><div class="chain-steps">
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Toda fonte primária é parcial</strong>: escrita por alguém, com interesse, para uma audiência específica</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><em>Exemplo</em> — <strong>Cícero sobre Catilina</strong>: narrativa do vencedor exagera ameaça para justificar execuções ilegais</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><em>Exemplo</em> — <strong>Monumentos de Augusto</strong>: arquitetura como propaganda, não como registro neutro</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><em>Exemplo</em> — <strong>"Bárbaro"</strong>: termo que distorce a complexidade das relações romano-germânicas</div></div>
+        <div class="chain-step"><span class="chain-arrow">→</span><div class="chain-text"><strong>Pergunta-chave sempre</strong>: Quem escreveu? Por quê? Quem se beneficia desta narrativa?</div></div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="concept-grid reveal">
+    <div class="concept-card"><div class="concept-icon">⚖️</div><div class="concept-label">Conceito</div><div class="concept-val"><strong>Anacronismo</strong><br>Aplicar valores modernos a figuras do passado</div></div>
+    <div class="concept-card"><div class="concept-icon">🪙</div><div class="concept-label">Mecanismo</div><div class="concept-val"><strong>Numismática</strong><br>Moedas como propaganda de onipresença imperial</div></div>
+    <div class="concept-card"><div class="concept-icon">🌾</div><div class="concept-label">Transição</div><div class="concept-val"><strong>Colonato</strong><br>Escravidão → Colonato → Feudalismo medieval</div></div>
+    <div class="concept-card"><div class="concept-icon">🗡️</div><div class="concept-label">Ruptura</div><div class="concept-val"><strong>Violência Política</strong><br>Graco: quando o assassinato virou ferramenta normal</div></div>
+    <div class="concept-card"><div class="concept-icon">🏛️</div><div class="concept-label">Paradoxo</div><div class="concept-val"><strong>Panem et Circenses</strong><br>Controle social pelo entretenimento e dependência</div></div>
+    <div class="concept-card"><div class="concept-icon">📖</div><div class="concept-label">Método</div><div class="concept-val"><strong>Crítica de Fontes</strong><br>Questionar autoria, interesse e audiência</div></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+   SIMULADO DE PROVA — ADULT
+══════════════════════════════════════════ -->
+<section id="simulado-adult" class="reveal">
+  <div class="orn"><span>❧</span></div>
+
+  <div class="sim-header">
+    <div class="sim-eyebrow">Avaliação Dissertativa · Duas Fontes</div>
+    <div class="sim-title">Simulado de Prova</div>
+    <p class="sim-desc">Questões formuladas no estilo dissertativo do Prof. Guido — com armadilhas de interpretação e análise de fontes primárias</p>
+    <div class="sim-warn">⚠ Atenção às "armadilhas" de interpretação em cada questão</div>
+  </div>
+
+  <!-- FONTES -->
+  <div class="sources-grid reveal">
+    <!-- Fonte 1 -->
+    <div class="source-box">
+      <div class="source-header">
+        <div class="source-badge">Fonte 1</div>
+        <div class="source-meta">Texto Escrito · Séc. II d.C.</div>
+      </div>
+      <div class="source-body">
+        <p><em>"O povo que antes distribuía poderes militares, consulados, legiões e tudo o mais, agora refreou seus anseios e limita seus desejos a duas coisas apenas: <strong>pão e espetáculos</strong>."</em></p>
+        <div class="source-cite">Décimo Júnio Juvenal, <em>Sátiras</em>, Livro X, vv. 77–81 (séc. II d.C.) — Aristocrata romano crítico da perda de virtude cívica.</div>
+      </div>
+      <div class="source-analysis">
+        <p>⚑ Lembrete: quem é Juvenal? Com que interesse ele escreve?</p>
+      </div>
+    </div>
+    <!-- Fonte 2 -->
+    <div class="source-box">
+      <div class="source-header">
+        <div class="source-badge">Fonte 2</div>
+        <div class="source-meta">Estátua Imperial · Mármore · Séc. I d.C.</div>
+      </div>
+      <div class="source-body">
+        <div class="source-img-placeholder">
+          <div class="statue-icon">🗿</div>
+          <p>Estátua apresentada pelo professor</p>
+        </div>
+        <p class="desc">Representação de governante romano em postura de comando: braço direito estendido em gesto de arenga, vestimenta militar (<em>paludamentum</em>), <strong>pés descalços</strong>, figura de divindade junto à perna esquerda. Mármore policromado, Roma, séc. I d.C.</p>
+        <div class="source-cite">Possíveis identificações: Augusto de Prima Porta · estátua de imperador divinizado · representação imperial honorífica</div>
+      </div>
+      <div class="source-analysis">
+        <p>⚑ Quais elementos iconográficos comunicam poder e divindade?</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUESTÕES -->
+  <div class="sim-questions">
+
+    <!-- Q1 -->
+    <div class="sim-q reveal">
+      <button class="sim-q-trigger" onclick="toggleSimQ(this)">
+        <div class="sim-q-num">I</div>
+        <div class="sim-q-text">
+          <div class="sim-q-label">Questão 1 · Análise da Fonte 1 + Conhecimentos</div>
+          <p>A partir da Fonte 1 e dos seus conhecimentos históricos, explique de que forma o conceito de <em>Panem et Circenses</em> funcionava como instrumento de controle social no Império Romano. Identifique pelo menos <strong>dois mecanismos concretos</strong> utilizados pelos imperadores e analise criticamente a própria fonte apresentada.</p>
+        </div>
+        <div class="sim-q-icon">›</div>
+      </button>
+      <div class="sim-q-body">
+        <div class="sim-q-answer">
+          <div class="answer-label">Gabarito comentado</div>
+          <div class="sources-ref"><span class="src-badge">Fonte 1</span><span class="src-badge">Parte II — Tópico 3</span></div>
+          <p class="answer-p">O conceito de <em>Panem et Circenses</em> ("pão e espetáculos"), sintetizado pelo poeta Juvenal na Fonte 1, descreve a <strong>estratégia deliberada dos imperadores romanos de substituir a participação política ativa da plebe pela satisfação de suas necessidades materiais e de entretenimento</strong>. Trata-se de uma forma sofisticada de controle social que agia em dois eixos complementares.</p>
+          <p class="answer-p">O primeiro mecanismo era o <strong>material</strong>: a distribuição gratuita de trigo (<em>annona</em>) garantia que a plebe urbana não passasse fome, neutralizando a principal motivação para revoltas. Paralelamente, obras públicas como <strong>aquedutos</strong> (Aqua Claudia) e <strong>termas</strong> (Termas de Caracala) demonstravam concretamente que o imperador zelava pelo bem-estar cotidiano de cada cidadão, criando uma relação de dependência e gratidão. O segundo mecanismo era o <strong>simbólico-distrativo</strong>: espetáculos no Coliseu — lutas de gladiadores, <em>venationes</em> (combates com animais selvagens) e <em>naumaquias</em> (batalhas navais encenadas) — absorviam a atenção e a energia emocional da população, tornando-a incapaz de se organizar politicamente.</p>
+          <p class="answer-p">O resultado estrutural, como Juvenal critica amargamente, foi a transformação do <em>populus romanus</em> — que outrora elegeu cônsules e decidiu guerras — numa massa politicamente passiva e dependente. A virtude cívica republicana foi substituída pela dependência imperial.</p>
+          <div class="answer-trap">⚠ <strong>Atenção à armadilha da Fonte 1:</strong> Juvenal não é um observador neutro. É um aristocrata conservador do século II d.C. que idealiza a República e critica o que considera a degeneração moral de Roma. A sua perspectiva é a de quem vê com nostalgia o passado republicano — não um historiador imparcial. A crítica ao <em>panem et circenses</em> também contém um elemento elitista: o desprezo pelos gostos e necessidades das classes populares. Toda fonte primária deve ser analisada em função de quem escreveu, em que contexto e com que interesse.</div>
+          <div class="answer-tip">💡 Dica de dissertativa: mencione a contradição de que este mecanismo de controle foi eficaz no curto prazo, mas contribuiu para a dependência estrutural do Império ao impedir que a população desenvolvesse capacidade de auto-organização — fragilizando o tecido social a longo prazo.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="sim-q reveal">
+      <button class="sim-q-trigger" onclick="toggleSimQ(this)">
+        <div class="sim-q-num">II</div>
+        <div class="sim-q-text">
+          <div class="sim-q-label">Questão 2 · Análise da Fonte 2 (Estátua)</div>
+          <p>Analise a Fonte 2. Identifique e interprete <strong>pelo menos dois elementos iconográficos</strong> presentes na representação, explicando de que forma esta obra visual funcionava como <strong>propaganda imperial</strong>. Como os imperadores romanos utilizavam a arte e a arquitetura para consolidar e legitimar o seu poder na ausência de meios de comunicação modernos?</p>
+        </div>
+        <div class="sim-q-icon">›</div>
+      </button>
+      <div class="sim-q-body">
+        <div class="sim-q-answer">
+          <div class="answer-label">Gabarito comentado</div>
+          <div class="sources-ref"><span class="src-badge">Fonte 2</span><span class="src-badge">Parte II — Tópicos 1 e 2</span></div>
+          <p class="answer-p">A Fonte 2 é um exemplo paradigmático da <strong>arte imperial romana como instrumento de propaganda política</strong>. Na ausência de meios de comunicação de massa modernos, o Império criou um sofisticado sistema de difusão da imagem e da mensagem do poder por meio de esculturas, monumentos, arcos triunfais e moedas.</p>
+          <p class="answer-p">O primeiro elemento iconográfico central são os <strong>pés descalços</strong> do governante representado. Na cultura greco-romana, andar descalço era atributo exclusivo das divindades — figuras mortais eram representadas calçadas. Ao mostrar o imperador descalço, a escultura operava uma <strong>fusão deliberada entre poder político e legitimidade religiosa</strong>: o governante não era apenas o chefe do Estado, mas um ser de natureza semi-divina, protegido e ungido pelos deuses.</p>
+          <p class="answer-p">O segundo elemento é o <strong>braço estendido em gesto de arenga</strong> (<em>adlocutio</em>), postura que evoca a figura do general que arenga as tropas e do orador que conduz o povo — símbolos de comando, autoridade e eloquência. Este gesto comunica domínio sobre o espaço e sobre os que o observam, estabelecendo uma hierarquia visual imediata.</p>
+          <p class="answer-p">Num contexto em que a esmagadora maioria da população era analfabeta e nunca veria o imperador pessoalmente, estas representações escultóricas — instaladas em praças públicas, fóruns e termas — funcionavam como <strong>instrumentos de onipresença simbólica</strong>. Complementadas pelas moedas com o rosto imperial (que circulavam do Reno à Mesopotâmia), garantiam que a imagem do poder chegasse até os confins do Império.</p>
+          <div class="answer-trap">⚠ <strong>Armadilha clássica:</strong> Não interprete a estátua como um "retrato fiel" do imperador. Estas obras eram altamente estilizadas e idealizadas, seguindo uma gramática visual codificada cujo objetivo era comunicar poder, não registrar a aparência real. São fontes ideológicas, não documentais — e devem ser lidas como tal.</div>
+          <div class="answer-tip">💡 Se a estátua apresentada for o Augusto de Prima Porta especificamente: aponte também o <em>Eros</em> (divindade) junto à perna esquerda, reforçando a linhagem divina da família Júlia, e a couraça decorada com cenas cosmológicas, que inserem Augusto num quadro de ordenação divina do universo.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="sim-q reveal">
+      <button class="sim-q-trigger" onclick="toggleSimQ(this)">
+        <div class="sim-q-num">III</div>
+        <div class="sim-q-text">
+          <div class="sim-q-label">Questão 3 · Síntese · Articulação das duas Fontes</div>
+          <p>Relacionando as duas fontes apresentadas e os seus conhecimentos históricos, explique as <strong>razões estruturais</strong> que levaram o Império Romano a investir tão intensamente em mecanismos de propaganda e controle social. Qual é a relação entre esses instrumentos e as <strong>contradições que, mais tarde, levariam ao colapso do Império</strong>? Demonstre que compreende a ligação entre as três partes da matéria.</p>
+        </div>
+        <div class="sim-q-icon">›</div>
+      </button>
+      <div class="sim-q-body">
+        <div class="sim-q-answer">
+          <div class="answer-label">Gabarito comentado — Questão de síntese</div>
+          <div class="sources-ref"><span class="src-badge">Fontes 1 e 2</span><span class="src-badge">Partes I, II e III</span></div>
+          <p class="answer-p">Ambas as fontes revelam, em conjunto, uma <strong>fragilidade estrutural fundamental do Império Romano</strong>: a necessidade permanente de fabricar legitimidade e consenso num sistema de poder que era, na sua essência, ilegítimo perante as tradições republicanas que o precederam.</p>
+          <p class="answer-p">A intensidade do investimento em propaganda — tanto na dimensão material do <em>panem et circenses</em> (Fonte 1) quanto na dimensão simbólica da arte estatal (Fonte 2) — explica-se pelo <strong>paradoxo central de Augusto</strong>: acumular poder absoluto sem parecer uma ruptura com a República. Desde o primeiro imperador, o regime necessitava de legitimação constante porque não dispunha de uma base constitucional sólida. A propaganda era, portanto, não um luxo, mas uma <strong>necessidade estrutural de sobrevivência política</strong>.</p>
+          <p class="answer-p">Esta dependência do consenso fabricado criou, porém, uma contradição de longo prazo com as causas do colapso do Império. O modelo econômico que sustentava tanto o "pão" (trigo gratuito, obras públicas) quanto o "circo" (Coliseu, espetáculos) dependia das riquezas trazidas pelas guerras de conquista contínua. Quando o Império parou de expandir-se (século II d.C.), o combustível econômico secou: <strong>sem guerras não havia escravos, sem escravos a produção agrícola colapsou, sem produção surgiu a inflação</strong> — e os imperadores, para pagar os exércitos de fronteira, adulteraram as próprias moedas, agravando o ciclo.</p>
+          <p class="answer-p">O sistema que a Fonte 1 descreve — uma plebe mantida passiva pelo entretenimento e pela dependência alimentar — revelou então a sua vulnerabilidade: uma população que nunca desenvolveu autonomia política e econômica era incapaz de resistir à crise. A dependência criada pelo <em>panem et circenses</em> tornou-se um fator de fragilidade quando o Estado não mais conseguiu entregar o pão prometido. Simultaneamente, o investimento simbólico da Fonte 2 — que equiparava o imperador a uma divindade — tornava impossível qualquer reforma estrutural séria sem abalar a própria legitimidade do sistema.</p>
+          <p class="answer-p">Conclui-se, portanto, que <strong>os mesmos instrumentos que mantiveram o Império coeso durante séculos tornaram-se obstáculos à sua adaptação quando as condições estruturais se alteraram</strong>. O colapso de 476 d.C. não foi causado por uma invasão externa repentina, mas pela <strong>implosão de contradições internas</strong> que haviam sido mascaradas — e amplificadas — pela própria maquinaria de controle que as duas fontes ilustram.</p>
+          <div class="answer-tip">💡 Esta questão é a "armadilha mestre" da prova: exige que você não trate as três partes da matéria como blocos separados, mas como fases de um único processo. A conexão República → Império → Colapso é a espinha dorsal da análise. Quem responder apenas com o que a Fonte 1 diz ou apenas descrever a estátua sem conectar ao processo histórico mais amplo perderá os pontos da síntese.</div>
+          <div class="answer-trap">⚠ <strong>Evite:</strong> Tratar a queda de Roma como inevitável ou como simples consequência de "invasões bárbaras". O argumento forte é o da implosão interna estrutural — e as duas fontes são evidências diretas das contradições que a geraram.</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end sim-questions -->
+</section>
+
+</div><!-- end .wrap -->
+</div><!-- end #panel-adult -->
+
+
+<!-- ══════════════════════════════════════════
+   KIDS PANEL
+══════════════════════════════════════════ -->
+<div id="panel-kids" class="panel">
+
+  <div class="kids-hero">
+    <span class="kids-hero-emoji">🏛️</span>
+    <h1>A História de <span>Roma</span></h1>
+    <p class="kids-hero-sub">Uma aventura de guerreiros, imperadores e muito drama! 🎭</p>
+    <div>
+      <span class="kids-badge">🗺️ Fácil de entender</span>
+      <span class="kids-badge">✨ Cheio de histórias</span>
+      <span class="kids-badge">🎓 Com simulado de prova!</span>
+    </div>
+  </div>
+
+  <div class="kids-nav">
+    <button class="kids-nav-btn active" onclick="kScroll('k-intro',this)">🌍 Roma</button>
+    <button class="kids-nav-btn" onclick="kScroll('k-part1',this)">⚔️ A Crise</button>
+    <button class="kids-nav-btn" onclick="kScroll('k-part2',this)">👑 Imperador</button>
+    <button class="kids-nav-btn" onclick="kScroll('k-part3',this)">📉 A Queda</button>
+    <button class="kids-nav-btn" onclick="kScroll('k-recap',this)">⭐ Resumão</button>
+    <button class="kids-nav-btn" onclick="kScroll('simulado-kids',this)">🎓 Simulado</button>
+  </div>
+
+  <div class="kids-wrap">
+
+    <!-- INTRO -->
+    <div class="k-section" id="k-intro">
+      <div class="k-section-header">
+        <div class="k-section-emoji">🌍</div>
+        <div class="k-section-title">O que era Roma?
+          <span>Uma cidade que virou dona do mundo inteiro!</span>
+        </div>
+      </div>
+
+      <div class="k-root">
+        <div class="k-root-grid">
+          <div class="k-root-body">
+            <p>Imagina uma cidade tão poderosa que mandou em quase <strong>todo o mundo por mais de 500 anos</strong>! Isso era Roma — uma cidade na Itália que cresceu, cresceu, e cresceu até dominar desde a Europa até partes da África e da Ásia! 🗺️</p>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Roma dominou o mundo por + de 500 anos. Começou pequena e virou um império gigante!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">🏙️</div>Como Roma funcionava?</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <p>No começo, Roma era governada por um grupo chamado <strong>Senado</strong> — como um clube de pessoas ricas que tomavam decisões juntas. Isso se chamava <strong>República</strong>!</p>
+            <div class="k-story">Pensa assim: era como se a escola fosse dirigida por um conselho de professores que votam juntos. Ninguém manda sozinho!</div>
+            <p>O problema? As regras foram feitas para uma cidade pequenininha. Roma foi crescendo tanto que as velhas regras não serviam mais — era como tentar usar a roupa de quando você tinha 2 anos! 👕</p>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>República = grupo decidindo junto. Regras feitas pra cidade pequena não funcionam pra império gigante!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="k-div">🌀</div>
+
+    <!-- PART 1 -->
+    <div class="k-section" id="k-part1">
+      <div class="k-section-header">
+        <div class="k-section-emoji">⚔️</div>
+        <div class="k-section-title">A Grande Confusão da República
+          <span>Quando tudo começou a dar errado...</span>
+        </div>
+      </div>
+
+      <div class="k-root">
+        <div class="k-root-grid">
+          <div class="k-root-body">
+            <p>Imagina que sua turma começa a brigar por causa de guloseimas 🍫 — quem fica com mais, quem fica com menos. Roma teve uma briga parecida, só que com <strong>terras e dinheiro</strong>, e ficou cada vez mais violenta!</p>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Briga por terras virou violência política. As guerras enriqueceram os ricos e empobreceram os agricultores.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">1</div>Os Irmãos Graco — queriam dividir as terras</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <div class="k-cols">
+              <div class="k-col"><div class="k-col-title">🌱 O que queriam?</div><p>Redistribuir terras dos ricos com os agricultores pobres. Uma ideia de justiça!</p></div>
+              <div class="k-col"><div class="k-col-title">😢 O que aconteceu?</div><p>Os senadores ricos os <strong>mataram</strong>! Violência virou ferramenta política.</p></div>
+            </div>
+            <div class="k-trap">
+              <div class="k-trap-label">🤔 Mas por que eles queriam dividir as terras?</div>
+              <p>Eles não eram super-heróis da bondade! O motivo real era: <strong>só quem tinha terra podia ser soldado</strong>. Sem agricultores, o exército acabava! Era <strong>estratégia militar disfarçada de bondade</strong>.</p>
+            </div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Reforma agrária = manter soldados, não só bondade! Assassinados pelos senadores → violência virou normal.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">2</div>Sula — invadiu a própria cidade!</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <p>Em Roma "ditador" era um trabalho <strong>temporário de 6 meses</strong> só para emergências. Depois devolviam o poder!</p>
+            <div class="k-trap">
+              <div class="k-trap-label">😱 Sula fez uma coisa maluca!</div>
+              <p>Sula invadiu Roma com seu <strong>próprio exército</strong> para tomar o poder! Como um policial que usa a viatura para assaltar um banco. E ficou no poder sem prazo para sair!</p>
+            </div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Ditadura romana = 6 meses legal. Sula perverteu: invadiu Roma à força e ficou indefinidamente!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">3</div>Espártaco — o escravo que fugiu! 🏃</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <p>Espártaco era um escravo que fugiu e juntou um exército enorme de outros escravos para lutar contra Roma!</p>
+            <div class="k-trap">
+              <div class="k-trap-label">🧐 Ele lutava para libertar todos os escravos?</div>
+              <p>Não! Na época, todo mundo achava a escravidão <strong>normal</strong>. Espártaco queria só <strong>ele e seus amigos livres</strong>. Julgar pessoas do passado com os valores de hoje se chama <strong>anacronismo</strong>! 📱</p>
+            </div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Espártaco = liberdade individual, não abolição. Julgar o passado com olhos do presente = anacronismo!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">4</div>Catilina e Cícero — a história do vencedor 📜</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <p>Catilina foi acusado de querer incendiar Roma. Cícero, o chefe do governo, contou a história toda.</p>
+            <div class="k-trap">
+              <div class="k-trap-label">🕵️ Mas será que é verdade?</div>
+              <p>A história foi contada <strong>só pelo vencedor — Cícero!</strong> Ele pode ter exagerado para parecer herói. Sempre pergunte: <strong>quem escreveu? Por quê? Quem ganhou com essa história?</strong></p>
+            </div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Só ouvimos a versão do vencedor! Toda história tem um ponto de vista. Sempre perguntar: quem escreveu e por quê?</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">5</div>Júlio César — o homem mais famoso! 🗡️</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <p>César, Pompeu e Crasso fizeram um acordo secreto para dividir o poder — o "Monstro de Três Cabeças"! Mas César foi ficando mais e mais poderoso...</p>
+            <div class="k-story">César virou "ditador para sempre"! Os senadores o mataram em 44 a.C. O famoso "Et tu, Brute?" vem daí. Mas não adiantou — a República acabou mesmo assim!</div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Triunvirato = poder às escondidas. César "ditador perpétuo" → assassinado → República não sobreviveu mesmo assim.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="k-div">⭐</div>
+
+    <!-- PART 2 -->
+    <div class="k-section" id="k-part2">
+      <div class="k-section-header">
+        <div class="k-section-emoji">👑</div>
+        <div class="k-section-title">O Imperador que Não Podia Parecer Rei!
+          <span>Augusto e os truques de poder...</span>
+        </div>
+      </div>
+
+      <div class="k-root">
+        <div class="k-root-grid">
+          <div class="k-root-body">
+            <p>Após César, seu sobrinho <strong>Otávio Augusto</strong> ficou com todo o poder. Mas os romanos odiavam a palavra <strong>"rei"</strong>! Como ser dono de tudo sem parecer rei? 🤔</p>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Augusto = poder total, aparência de igualdade. Se chamou de "Princeps" (primeiro amigo) — nunca de rei!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">1</div>Construções gigantes — propaganda de pedra! 🏛️</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <div class="k-cols">
+              <div class="k-col"><div class="k-col-title">🕊️ Altar da Paz</div><p>Dizia: "Olha, eu trouxe a PAZ! Depois de 100 anos de guerras — graças a mim!" Era propaganda em pedra!</p></div>
+              <div class="k-col"><div class="k-col-title">🏆 Arcos e Colunas</div><p>Lembravam às pessoas: "Nosso exército é invencível!" Como um outdoor gigante que durava mil anos!</p></div>
+            </div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Monumentos = propaganda física permanente. Arte usada para transmitir mensagens de poder a quem nem sabe ler!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">2</div>O segredo das moedas — o "Instagram" do imperador! 🪙</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <p>Sem televisão, sem internet. Como fazer todo mundo conhecer o rosto do imperador?</p>
+            <div class="k-fact"><div class="k-fact-icon">💡</div><div>Simples: <strong>coloca a cara dele em todas as moedas!</strong> Toda compra = ver o rosto imperial. E as estátuas mostravam o imperador <strong>descalço</strong> — sinal de que era quase um deus!</div></div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Moedas = onipresença imperial. Pés descalços na estátua = divindade. Poder político + religioso juntos!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">3</div>Pão e Circo — mantendo o povo quietinho! 🍞🎪</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <div class="k-cols">
+              <div class="k-col"><div class="k-col-title">🚿 Aquedutos e Termas</div><p>Água e banhos públicos de graça. O imperador demonstra que cuida do povo todo dia!</p></div>
+              <div class="k-col"><div class="k-col-title">⚔️ O Coliseu</div><p>Gladiadores de graça + trigo gratuito = povo distraído e com barriga cheia. Sem energia para se revoltar!</p></div>
+            </div>
+            <div class="k-story">Imagina se o governo desse videogame e pizza grátis todo dia! Você teria energia para protestar? 🎮🍕 Os romanos tinham exatamente esse esquema!</div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Pão = barriga cheia, sem revolta. Circo = distração, sem organização política. Controle social inteligente!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="k-div">💫</div>
+
+    <!-- PART 3 -->
+    <div class="k-section" id="k-part3">
+      <div class="k-section-header">
+        <div class="k-section-emoji">📉</div>
+        <div class="k-section-title">Como Roma Desmoronou?
+          <span>Uma bagunça que levou séculos!</span>
+        </div>
+      </div>
+
+      <div class="k-root">
+        <div class="k-root-grid">
+          <div class="k-root-body">
+            <p>Roma não caiu da noite para o dia! Foi como um castelo de areia que vai desmoronando aos pouquinhos durante <strong>séculos inteiros</strong>. Mas por quê? 🏰</p>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Queda = processo lento de séculos. Não foi invasão repentina — foi implosão interna progressiva!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">1</div>O Fim das Guerras = O Começo do Fim 😱</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <div class="k-chain">
+              <div class="k-chain-step"><div class="k-chain-arrow">1º</div><div class="k-chain-text">Roma para de conquistar novos territórios 🛑</div></div>
+              <div class="k-chain-step"><div class="k-chain-arrow">2º</div><div class="k-chain-text">Sem guerras → sem escravos novos chegando 👷</div></div>
+              <div class="k-chain-step"><div class="k-chain-arrow">3º</div><div class="k-chain-text">Sem escravos → menos comida produzida 🌾</div></div>
+              <div class="k-chain-step"><div class="k-chain-arrow">4º</div><div class="k-chain-text">Menos comida → fome e preços nas alturas! 💸</div></div>
+              <div class="k-chain-step"><div class="k-chain-arrow">5º</div><div class="k-chain-text">Moedas de bronze no lugar de ouro = moeda falsa! 🪙❌</div></div>
+              <div class="k-chain-step"><div class="k-chain-arrow">6º</div><div class="k-chain-text">Moeda falsa → ainda mais inflação → crise total 🌪️</div></div>
+            </div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Roma dependia de guerras para ter escravos e riqueza. Sem guerras → cadeia de crises em domínó!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">2</div>Todo mundo fugiu das cidades! 🏃‍♀️</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <p>Com fome e insegurança nas cidades, os ricos fugiram para fazendas no campo. Os pobres foram junto, precisando de proteção!</p>
+            <div class="k-fact"><div class="k-fact-icon">🌱</div><div>Nasceu o <strong>Colonato</strong>: trabalhar na fazenda do rico em troca de comida e proteção. Isso virou o <strong>Feudalismo Medieval</strong> da Idade Média!</div></div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Colonato = trabalho por proteção nas fazendas. É o embrião direto do Feudalismo medieval!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">3</div>Os Cristãos — por que eram perseguidos? ✝️</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <div class="k-trap">
+              <div class="k-trap-label">🤔 A razão REAL era política!</div>
+              <p>Cristãos se recusavam a adorar o imperador como deus. Em Roma, isso era <strong>traição ao Estado</strong>, não só diferença de religião! Mais tarde Constantino oficializou o Cristianismo para usar sua força e unir o Império! 🤝</p>
+            </div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>Perseguição = traição política, não só religião! Depois o Cristianismo virou "cola" para unir o Império fragmentado.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-topic">
+        <div class="k-topic-title"><div class="k-topic-num">4</div>Os "Bárbaros" — quem eram de verdade? 🛡️</div>
+        <div class="k-topic-grid">
+          <div class="k-topic-body">
+            <div class="k-trap">
+              <div class="k-trap-label">😤 "Bárbaro" era um xingamento!</div>
+              <p>"Bárbaro" = quem não falava latim/grego. E o mais louco: os romanos <strong>convidaram esses povos para o próprio exército</strong>! Roma não foi invadida de surpresa — ela <strong>desmoronou por dentro bem devagar</strong> até 476 d.C. 🚗</p>
+            </div>
+          </div>
+          <div class="k-mnote">
+            <div class="k-mnote-label">📌 Resuminho</div>
+            <p>"Bárbaro" = xingamento racista. Germânicos já estavam no exército romano! Queda = implosão interna, não invasão.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="k-div">🎉</div>
+
+    <!-- RECAP -->
+    <div class="k-section" id="k-recap">
+      <div class="k-section-header">
+        <div class="k-section-emoji">⭐</div>
+        <div class="k-section-title">O Resumão Mágico!<span>Tudo que você precisa lembrar</span></div>
+      </div>
+      <div class="k-recap">
+        <div class="k-recap-title">🌟 As 8 coisas mais importantes</div>
+        <ul>
+          <li>Roma cresceu demais e suas regras antigas não davam conta — roupa de bebê numa pessoa adulta!</li>
+          <li>Irmãos Graco queriam dividir terras para manter o exército forte — nem sempre bondade é só bondade!</li>
+          <li>Espártaco lutou pela própria liberdade, não para abolir a escravidão — cuidado com anacronismo!</li>
+          <li>A história de Catilina foi contada pelo vencedor Cícero — sempre: quem escreveu e por quê?</li>
+          <li>Augusto controlou tudo sem chamar de rei — propaganda com moedas, estátuas e monumentos!</li>
+          <li>Pão e Circo = povo com barriga cheia e distraído = ninguém se rebela. Funciona até hoje!</li>
+          <li>Roma desmoronou por dentro por séculos: sem guerras → sem escravos → inflação → moeda falsa → êxodo!</li>
+          <li>"Bárbaro" era xingamento — germânicos já estavam no exército romano antes da queda!</li>
+        </ul>
+      </div>
+      <div class="k-concept-grid">
+        <div class="k-concept-card"><div class="k-concept-icon">⚖️</div><div class="k-concept-title">Anacronismo</div><div class="k-concept-desc">Julgar o passado com olhos do presente. Injusto — as pessoas não sabiam o que sabemos hoje!</div></div>
+        <div class="k-concept-card"><div class="k-concept-icon">🪙</div><div class="k-concept-title">Numismática</div><div class="k-concept-desc">Moedas com cara do imperador = "Instagram" do mundo antigo! Chegava em todo canto.</div></div>
+        <div class="k-concept-card"><div class="k-concept-icon">🌾</div><div class="k-concept-title">Colonato</div><div class="k-concept-desc">Trabalhar na fazenda do rico por proteção. Começo do Feudalismo medieval!</div></div>
+        <div class="k-concept-card"><div class="k-concept-icon">🗡️</div><div class="k-concept-title">Violência Política</div><div class="k-concept-desc">Quando mataram os Graco, a violência virou "normal" na política romana.</div></div>
+        <div class="k-concept-card"><div class="k-concept-icon">🍞</div><div class="k-concept-title">Pão e Circo</div><div class="k-concept-desc">Comida + entretenimento = povo passivo. Truque antigo que funciona até hoje!</div></div>
+        <div class="k-concept-card"><div class="k-concept-icon">🔍</div><div class="k-concept-title">Crítica de Fontes</div><div class="k-concept-desc">Sempre: quem escreveu? Por quê? A história dos vencedores esconde a dos outros!</div></div>
+      </div>
+    </div>
+
+    <div class="k-div">🎓</div>
+
+    <!-- KIDS SIMULADO -->
+    <div class="k-section" id="simulado-kids">
+      <div class="k-sim-header">
+        <h2>🎓 Simulado de Prova!</h2>
+        <p>Duas fontes para analisar + 3 perguntas. Clique em cada pergunta para ver a resposta! 💪</p>
+      </div>
+
+      <!-- FONTES -->
+      <div class="k-sources-grid">
+        <!-- Fonte 1 -->
+        <div class="k-source-box">
+          <div class="k-source-hdr s1">
+            <div class="k-source-num">Fonte 1</div>
+            <div class="k-source-type">📜 Texto escrito</div>
+          </div>
+          <div class="k-source-content">
+            <p><em>"O povo romano, que antes escolhia generais e cônsules, agora quer apenas duas coisas: <strong>pão e espetáculos</strong>."</em></p>
+            <div class="k-cite">Juvenal, escritor romano (séc. II d.C.) — ele era um aristocrata que achava o povo muito preguiçoso!</div>
+          </div>
+        </div>
+        <!-- Fonte 2 -->
+        <div class="k-source-box">
+          <div class="k-source-hdr s2">
+            <div class="k-source-num s2">Fonte 2</div>
+            <div class="k-source-type">🗿 Estátua</div>
+          </div>
+          <div class="k-source-content">
+            <div class="k-statue-placeholder">
+              <div class="big-emoji">🗿</div>
+              <p>Estátua do seu professor</p>
+            </div>
+            <p class="desc">Governante romano: braço estendido como se estivesse dando um discurso, <strong>pés descalços</strong> (sinal de ser quase um deus!), roupa de general, escultura em mármore do séc. I d.C.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUESTIONS -->
+      <!-- Q1 -->
+      <div class="k-q-block">
+        <button class="k-q-trigger" onclick="toggleKidsQ(this)">
+          <div class="k-q-num">1</div>
+          <div class="k-q-content">
+            <div class="k-q-tag">📜 Usando a Fonte 1</div>
+            <p>O que era o "Pão e Circo" dos romanos? Como isso ajudava o imperador a controlar o povo? Dê pelo menos <strong>dois exemplos</strong> de como isso funcionava na prática.</p>
+          </div>
+          <div class="k-q-icon">›</div>
+        </button>
+        <div class="k-q-body">
+          <div class="k-answer">
+            <div class="k-answer-title">✅ Resposta completa</div>
+            <div class="k-srcs"><span class="k-src-tag">📜 Fonte 1</span><span class="k-src-tag">👑 Parte 2</span></div>
+            <p>O "Pão e Circo" (<em>Panem et Circenses</em>) era a estratégia dos imperadores romanos de <strong>dar comida e diversão de graça ao povo</strong> para que ninguém pensasse em se revoltar!</p>
+            <div class="k-answer-hl">O primeiro exemplo era o pão: o governo distribuía trigo gratuito e construía aquedutos (que levavam água às cidades) e termas (banhos públicos de graça). O povo ficava dependente e grato ao imperador.</div>
+            <p>O segundo exemplo era o circo: o Coliseu recebia lutas de gladiadores, batalhas com animais selvagens e até batalhas navais encenadas dentro do estádio com água — tudo de graça! Com a barriga cheia e a cabeça nas brigas dos gladiadores, o povo não tinha energia nem interesse para questionar o governo.</p>
+            <div class="k-answer-warn">⚠️ Atenção: A Fonte 1 foi escrita por Juvenal, um aristocrata que <strong>criticava</strong> o povo romano por se contentar com tão pouco. Ele achava que os romanos de antes eram mais corajosos e participativos. Isso significa que a fonte não é neutra — ele tem uma opinião forte!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="k-q-block">
+        <button class="k-q-trigger" onclick="toggleKidsQ(this)">
+          <div class="k-q-num">2</div>
+          <div class="k-q-content">
+            <div class="k-q-tag">🗿 Usando a Fonte 2</div>
+            <p>Olhe a estátua da Fonte 2 e encontre <strong>duas pistas</strong> (detalhes) que mostram que o imperador queria parecer um ser poderoso e quase divino. Por que era importante mostrar isso ao povo?</p>
+          </div>
+          <div class="k-q-icon">›</div>
+        </button>
+        <div class="k-q-body">
+          <div class="k-answer">
+            <div class="k-answer-title">✅ Resposta completa</div>
+            <div class="k-srcs"><span class="k-src-tag">🗿 Fonte 2</span><span class="k-src-tag">👑 Parte 2</span></div>
+            <p>A primeira pista são os <strong>pés descalços</strong>! Na cultura romana, apenas os deuses andavam descalços nas esculturas. Mostrar o imperador descalço era uma forma de dizer: "ele não é um homem comum — é quase um deus!"</p>
+            <div class="k-answer-hl">A segunda pista é o <strong>braço estendido</strong> dando um discurso. Essa postura mostrava que o imperador era o único líder, o único que merecia falar. Era uma imagem de autoridade total sobre todos.</div>
+            <p>Era importante mostrar isso porque a maioria do povo era analfabeta e nunca veria o imperador pessoalmente. As estátuas nas praças públicas faziam o imperador "aparecer" em todo lugar ao mesmo tempo — como uma mensagem que todo mundo entendia sem precisar ler!</p>
+            <div class="k-answer-warn">⚠️ Atenção: a estátua não é um retrato real! Era uma imagem idealizada e "arrumada" para passar uma mensagem. É mais propaganda do que fotografia!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="k-q-block">
+        <button class="k-q-trigger" onclick="toggleKidsQ(this)">
+          <div class="k-q-num">3</div>
+          <div class="k-q-content">
+            <div class="k-q-tag">🔗 Usando as duas fontes</div>
+            <p>Usando as duas fontes e o que você estudou: por que o Império Romano precisava tanto de propaganda e controle do povo? E como essa estratégia ajudou — mas também <strong>prejudicou</strong> — Roma no futuro, quando o Império começou a cair?</p>
+          </div>
+          <div class="k-q-icon">›</div>
+        </button>
+        <div class="k-q-body">
+          <div class="k-answer">
+            <div class="k-answer-title">✅ Resposta completa — a mais importante!</div>
+            <div class="k-srcs"><span class="k-src-tag">📜 Fonte 1</span><span class="k-src-tag">🗿 Fonte 2</span><span class="k-src-tag">Tudo!</span></div>
+            <p>As duas fontes mostram que o Império Romano tinha um <strong>problema escondido</strong>: ele não tinha um jeito justo e combinado de conquistar o poder. Augusto tomou o poder pela força depois das guerras civis. Por isso, precisava convencer o povo o tempo todo de que merecia mandar!</p>
+            <div class="k-answer-hl">Por isso o pão e o circo (Fonte 1) eram tão necessários: sem comida grátis e diversão, o povo podia se revoltar. E as estátuas e monumentos (Fonte 2) serviam para mostrar que o imperador era quase um deus — não se questiona um deus!</div>
+            <p>Mas aí vem o problema: todo esse sistema custava muito dinheiro. E o dinheiro vinha das guerras de conquista que traziam ouro e escravos. Quando Roma parou de crescer, o dinheiro acabou. Sem dinheiro, não tinha mais trigo grátis nem espetáculos — e o povo que tinha sido mantido passivo por séculos não sabia mais se organizar sozinho!</p>
+            <p>É como criar um cachorrinho dependente de você para tudo: quando você some, ele não sabe se virar. Roma criou um povo dependente — e quando o Império não conseguiu mais "pagar a conta", não havia mais cidadãos ativos para salvar a situação. O Império implodiu por dentro!</p>
+            <div class="k-answer-warn">⚠️ A grande sacada: os mesmos truques que mantiveram Roma unida por séculos foram os mesmos que a enfraqueceram quando a crise chegou! Isso é o que o professor chama de "contradição estrutural"!</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end simulado kids -->
+  </div><!-- end kids-wrap -->
+</div><!-- end panel-kids -->
+
+<!-- ═══ DARK MODE TOGGLE ═══ -->
+<button id="mode-toggle" onclick="toggleMode()" title="Alternar modo claro/escuro">🌙</button>
+
+<!-- ═══ CREDITS FOOTER ═══ -->
+<footer id="footer-credits" style="
+  background:rgba(8,6,4,0.97);
+  border-top:1px solid rgba(201,160,53,0.18);
+  padding:48px 0 40px;
+  text-align:center;
+  position:relative;
+  z-index:10;
+  font-family:'Cormorant Garamond',Georgia,serif;
+">
+  <div style="max-width:700px;margin:0 auto;padding:0 32px;">
+    <!-- Ornament -->
+    <div style="font-family:'Uncial Antiqua',serif;font-size:28px;color:rgba(201,160,53,0.3);letter-spacing:12px;margin-bottom:32px;">· SPQR ·</div>
+
+    <!-- Author block -->
+    <div style="
+      background:linear-gradient(135deg,rgba(201,160,53,0.07),rgba(201,160,53,0.02));
+      border:1px solid rgba(201,160,53,0.25);
+      border-top:3px solid rgba(201,160,53,0.6);
+      border-radius:2px;
+      padding:28px 32px;
+      margin-bottom:20px;
+    ">
+      <div style="font-family:'Cormorant SC',serif;font-size:9px;letter-spacing:5px;color:rgba(201,160,53,0.5);margin-bottom:14px;">FEITO POR</div>
+      <div style="font-family:'Cormorant SC',serif;font-size:28px;font-weight:700;color:#e8c96a;letter-spacing:3px;margin-bottom:6px;">Marco Polo</div>
+      <a href="https://instagram.com/marco_polo_ofc" target="_blank" style="
+        display:inline-flex;align-items:center;gap:8px;
+        font-family:'Cormorant SC',serif;font-size:12px;letter-spacing:3px;
+        color:rgba(201,160,53,0.7);
+        text-decoration:none;
+        border:1px solid rgba(201,160,53,0.2);
+        padding:6px 18px;
+        border-radius:2px;
+        margin-top:8px;
+        transition:all 0.2s;
+      " onmouseover="this.style.color='#e8c96a';this.style.borderColor='rgba(201,160,53,0.5)'" onmouseout="this.style.color='rgba(201,160,53,0.7)';this.style.borderColor='rgba(201,160,53,0.2)'">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        @marco_polo_ofc
+      </a>
+    </div>
+
+    <!-- Materials & disclaimer row -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:24px;">
+      <div style="
+        background:rgba(15,12,8,0.8);
+        border:1px solid rgba(201,160,53,0.15);
+        border-radius:2px;
+        padding:18px 20px;
+        text-align:left;
+      ">
+        <div style="font-family:'Cormorant SC',serif;font-size:9px;letter-spacing:4px;color:rgba(201,160,53,0.4);margin-bottom:8px;">MATERIAIS FORNECIDOS POR</div>
+        <div style="font-family:'Cormorant SC',serif;font-size:14px;color:#c9a035;font-weight:600;">Prof. Guido Guimarães Santos</div>
+        <div style="font-size:13px;color:rgba(168,144,112,0.7);font-style:italic;margin-top:4px;">Professor de História</div>
+      </div>
+      <div style="
+        background:rgba(15,12,8,0.8);
+        border:1px solid rgba(201,160,53,0.15);
+        border-radius:2px;
+        padding:18px 20px;
+        text-align:left;
+      ">
+        <div style="font-family:'Cormorant SC',serif;font-size:9px;letter-spacing:4px;color:rgba(201,160,53,0.4);margin-bottom:8px;">DECLARAÇÃO</div>
+        <div style="font-size:14px;color:rgba(204,192,160,0.85);line-height:1.5;">Produzido de forma <strong style="color:#e8c96a;font-weight:500;">independente</strong> por Marco Polo, exclusivamente para <strong style="color:#e8c96a;font-weight:500;">fins educacionais</strong>.</div>
+      </div>
+    </div>
+
+    <!-- Bottom line -->
+    <div style="font-family:'Cormorant SC',serif;font-size:10px;letter-spacing:3px;color:rgba(201,160,53,0.25);">
+      HISTÓRIA ANTIGA · REPÚBLICA & IMPÉRIO ROMANO · USO EDUCACIONAL NÃO COMERCIAL
+    </div>
+  </div>
+</footer>
+
+<script>
+// DARK / LIGHT MODE TOGGLE
+const STORAGE_KEY = 'roma-mode';
+const toggle = document.getElementById('mode-toggle');
+
+function applyMode(mode){
+  if(mode === 'light'){
+    document.body.classList.add('light-mode');
+    toggle.textContent = '🌙';
+    toggle.title = 'Modo noturno';
+    // Update footer for light mode
+    const ft = document.getElementById('footer-credits');
+    if(ft){ft.style.background='rgba(235,225,205,0.98)';ft.style.borderTopColor='rgba(150,110,30,0.25)';}
+  } else {
+    document.body.classList.remove('light-mode');
+    toggle.textContent = '☀️';
+    toggle.title = 'Modo claro';
+    const ft = document.getElementById('footer-credits');
+    if(ft){ft.style.background='rgba(8,6,4,0.97)';ft.style.borderTopColor='rgba(201,160,53,0.18)';}
+  }
+  localStorage.setItem(STORAGE_KEY, mode);
+}
+
+function toggleMode(){
+  const isLight = document.body.classList.contains('light-mode');
+  applyMode(isLight ? 'dark' : 'light');
+}
+
+// Apply saved preference on load (default: dark)
+(function(){
+  const saved = localStorage.getItem(STORAGE_KEY) || 'dark';
+  applyMode(saved);
+})();
+</script>
+
+<script>
+// Tab switch
+function switchTab(tab,btn){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('panel-'+tab).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// Progress
+window.addEventListener('scroll',()=>{
+  const p=document.getElementById('progress');
+  const h=document.documentElement;
+  p.style.width=((window.scrollY/(h.scrollHeight-h.clientHeight))*100)+'%';
+});
+
+// Reveal
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});
+},{threshold:0.06});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// Adult nav
+const sections=document.querySelectorAll('section[id]');
+const links=document.querySelectorAll('.nav-link');
+window.addEventListener('scroll',()=>{
+  if(!document.getElementById('panel-adult').classList.contains('active'))return;
+  let cur='';
+  sections.forEach(s=>{if(window.scrollY>=s.offsetTop-200)cur=s.id;});
+  links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+cur));
+});
+links.forEach(l=>l.addEventListener('click',e=>{
+  e.preventDefault();
+  const t=document.querySelector(l.getAttribute('href'));
+  if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+}));
+
+// Adult accordion
+function toggleChain(btn){
+  const body=btn.nextElementSibling;
+  const isOpen=btn.classList.contains('open');
+  document.querySelectorAll('.chain-trigger').forEach(b=>{b.classList.remove('open');b.nextElementSibling.classList.remove('open');});
+  if(!isOpen){btn.classList.add('open');body.classList.add('open');}
+}
+
+// Simulado adult
+function toggleSimQ(btn){
+  const body=btn.nextElementSibling;
+  const isOpen=btn.classList.contains('open');
+  document.querySelectorAll('.sim-q-trigger').forEach(b=>{b.classList.remove('open');b.nextElementSibling.classList.remove('open');});
+  if(!isOpen){btn.classList.add('open');body.classList.add('open');}
+}
+
+// Simulado kids
+function toggleKidsQ(btn){
+  const body=btn.nextElementSibling;
+  const isOpen=btn.classList.contains('open');
+  document.querySelectorAll('.k-q-trigger').forEach(b=>{b.classList.remove('open');b.nextElementSibling.classList.remove('open');});
+  if(!isOpen){btn.classList.add('open');body.classList.add('open');}
+}
+
+// Kids scroll
+function kScroll(id,btn){
+  document.querySelectorAll('.kids-nav-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const el=document.getElementById(id);
+  if(el){
+    const top=el.getBoundingClientRect().top+window.scrollY-120;
+    window.scrollTo({top,behavior:'smooth'});
+  }
+}
+
+// Kids nav spy
+window.addEventListener('scroll',()=>{
+  if(!document.getElementById('panel-kids').classList.contains('active'))return;
+  const ids=['k-intro','k-part1','k-part2','k-part3','k-recap','simulado-kids'];
+  const btns=document.querySelectorAll('.kids-nav-btn');
+  let cur=0;
+  ids.forEach((id,i)=>{
+    const el=document.getElementById(id);
+    if(el&&window.scrollY>=el.offsetTop-200)cur=i;
+  });
+  btns.forEach((b,i)=>b.classList.toggle('active',i===cur));
+});
+</script>
+</body>
+</html>
